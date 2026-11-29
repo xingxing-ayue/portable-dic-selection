@@ -14,13 +14,6 @@
 @media(prefers-color-scheme:dark){:root{--bg:#0f161a;--surface:#182228;--surface2:#202d35;--ink:#e9f0f3;--ink2:#aebec6;--ink3:#7f919c;--line:#33444e;--line2:#28373f;--accent:#3fb3ae;--accent-ink:#7fd4cf;--accent-soft:#17393a;--warn-bg:#3a2f16;--warn-ink:#e8c37a;--warn-line:#5c4a22;--bad-bg:#3d2222;--bad-ink:#f0a3a3;--ok-bg:#1e3626;--ok-ink:#8fd3a3}}
 *{box-sizing:border-box}html{overflow-x:clip}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}.wrap{max-width:1180px;margin:0 auto;padding:0 16px 64px}@media(min-width:900px){.wrap{padding:0 28px 80px}}
 header{padding:28px 0 0}.doc-kicker{font-size:12.5px;font-weight:700;color:var(--accent-ink);letter-spacing:.06em}h1{font-size:clamp(26px,4.5vw,36px);font-weight:900;line-height:1.2;margin:6px 0 8px}.meta{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--ink2);font-size:13.5px}.meta b{color:var(--ink)}
-.summary{margin-top:18px;background:var(--surface);border:1.5px solid var(--accent);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}
-.summary-head{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:16px 18px 12px;border-bottom:1px solid var(--line2)}
-.summary-head h2{margin:0;font-size:19px;font-weight:900}.summary-head p{margin:2px 0 0;color:var(--ink2);font-size:13px}
-.export-btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;border:0;font:inherit;font-size:15px;font-weight:900;padding:12px 20px;border-radius:8px;cursor:pointer;min-height:48px;white-space:nowrap}.export-btn:hover{filter:brightness(1.08)}.export-btn:disabled{opacity:.55;cursor:wait}
-.export-status{font-size:13px;color:var(--ink2)}.export-status.err{color:var(--bad-ink)}
-table.sum{width:100%;border-collapse:collapse;font-size:14px}table.sum th,table.sum td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line2);vertical-align:top}table.sum thead th{background:var(--surface2);font-size:12.5px;color:var(--ink2)}table.sum td.price{font-weight:900;font-size:16px;white-space:nowrap}table.sum tr:last-child td{border-bottom:none}
-.lowest{padding:13px 18px;background:var(--accent-soft);font-size:14px}.lowest b{font-weight:900}
 .tag{display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:1px 7px;white-space:nowrap}.tag.ok{background:var(--ok-bg);color:var(--ok-ink)}.tag.warn{background:var(--warn-bg);color:var(--warn-ink);border:1px solid var(--warn-line)}.tag.out{background:var(--bad-bg);color:var(--bad-ink)}.tag.mut{background:var(--surface2);color:var(--ink2)}
 section{margin-top:28px}.sec-head{margin-bottom:10px}.sec-head h2{font-size:19px;font-weight:900;margin:0}.sec-head p{margin:2px 0 0;color:var(--ink2);font-size:13.5px}
 .shell{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
@@ -29,7 +22,7 @@ table.dt{width:100%;border-collapse:collapse;font-size:13px;line-height:1.55}tab
 .scope{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:var(--r);padding:12px 16px;font-size:13.5px;color:var(--warn-ink);margin-top:16px}.scope p{margin:0}
 .software{border:1.5px dashed var(--line);border-radius:var(--r);background:var(--surface);padding:20px;min-height:84px;display:flex;align-items:center}.software p{margin:0;font-size:16px;font-weight:700;color:var(--ink3)}
 footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-size:12.5px;color:var(--ink3)}
-@media(max-width:760px){table.sum thead,table.dt thead{display:none}table.sum,table.sum tbody,table.sum tr,table.sum td,table.dt,table.dt tbody,table.dt tr,table.dt td{display:block;width:100%}table.sum td,table.dt td{border-bottom:none;padding:3px 16px}table.sum tr,table.dt tr{padding:12px 0;border-bottom:1px solid var(--line2)}td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;font-weight:700;color:var(--ink3)}td.n{text-align:left}td.n::before{content:"序号 ";color:var(--ink3);font-size:11.5px;font-weight:700}}
+@media(max-width:760px){table.dt thead{display:none}table.dt,table.dt tbody,table.dt tr,table.dt td{display:block;width:100%}table.sum td,table.dt td{border-bottom:none;padding:3px 16px}table.sum tr,table.dt tr{padding:12px 0;border-bottom:1px solid var(--line2)}td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;font-weight:700;color:var(--ink3)}td.n{text-align:left}td.n::before{content:"序号 ";color:var(--ink3);font-size:11.5px;font-weight:700}}
 </style>
 </head>
 <body>
@@ -38,28 +31,34 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
   <div class="doc-kicker">报价单 · 主机部分</div>
   <h1>便携式 DIC 系统主机报价单</h1>
   <div class="meta"><span>报价日期：<b>2026-11-29</b></span><span>适用范围：<b>仅主机本身</b>（Mini PC / 树莓派 / FPGA 三条路线）</span><span>币种：<b>人民币</b></span></div>
-  <div class="scope"><p><b>先看总价：</b>下方汇总卡就是结论。全部型号、来源与不推荐在后面分表里。正表只列现在国内能买、有货的型号，按价从低到高；不能买的收到表末“不能买 / 已下架”一节，一行一句话写清原因；非主力型号收到“非主力参考”一节。分销商“现货”多为全球仓，清关加 3–6 个工作日；只有 e络盟“上海仓”是真国内仓。价格为 2026-11-29 不登录核查：零刻中国官网、微雪、e络盟中国、得捷中国；不编价，不拿美元换算冒充人民币价。本次按便宜优先核价，贵档未追最新高价。新增内存、DIC 适用性两列。</p></div>
+  <div class="scope"><p><b>先看总价：</b>表一是结论，表二看明细。全部型号、来源与不推荐在后面分表里。正表只列现在国内能买、有货的型号，按价从低到高；不能买的收到表末“不能买 / 已下架”一节，一行一句话写清原因；非主力型号收到“非主力参考”一节。分销商“现货”多为全球仓，清关加 3–6 个工作日；只有 e络盟“上海仓”是真国内仓。价格为 2026-11-29 不登录核查：零刻中国官网、微雪、e络盟中国、得捷中国；不编价，不拿美元换算冒充人民币价。本次按便宜优先核价，贵档未追最新高价。新增内存、DIC 适用性两列。</p></div>
 </header>
-<div class="summary" aria-labelledby="sum-h">
-  <div class="summary-head">
-    <div><h2 id="sum-h">总价汇总（主力档）</h2><p>每条路线只列一个主力档，先看这一张就够定预算。</p></div>
+<section aria-labelledby="quick-h">
+  <div class="sec-head" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
+    <div><h2 id="quick-h">表一 · 选型速览</h2><p>只看这一张就能定买哪款；要明细去表二。</p></div>
     <div style="display:flex;flex-direction:column;gap:6px;align-items:flex-end">
       <button type="button" class="export-btn" id="btn-export"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>导出 Excel（全部表）</button>
       <span class="export-status" id="export-status" role="status" aria-live="polite"></span>
     </div>
   </div>
-  <table class="sum" id="table-summary">
-    <thead><tr><th>路线</th><th>主力型号</th><th>配置</th><th>内存</th><th>USB 3.0</th><th>DIC 适用性</th><th>人民币价</th><th>状态</th></tr></thead>
+  <div class="shell"><table class="dt" id="table-quick">
+    <thead>
+      <tr><th>型号</th><th>内存</th><th>人民币价</th><th>DIC 适用性</th></tr>
+    </thead>
     <tbody>
-      <tr><td data-l="路线"><b>Mini PC</b></td><td data-l="主力型号"><b>零刻 EQi13</b></td><td data-l="配置">13420H</td><td data-l="内存"><b>16GB DDR4</b></td><td data-l="USB 3.0">合格：3×USB-A 3.2 10Gbps + 1×USB-C 10Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>推荐：</b>性价比首选</td><td class="price mono" data-l="人民币价">¥1,799</td><td data-l="状态"><span class="tag ok">在售</span> 零刻中国官网</td></tr>
-      <tr><td data-l="路线"><b>树莓派</b></td><td data-l="主力型号"><b>Raspberry Pi 5</b></td><td data-l="配置">8GB</td><td data-l="内存"><b>8GB</b></td><td data-l="USB 3.0">合格：内置 2×USB 3.0</td><td data-l="DIC 适用性"><b>推荐：</b>轻中量够用</td><td class="price mono" data-l="人民币价">¥1,447.18 起</td><td data-l="状态"><span class="tag ok">有货</span> e络盟含税价；微雪 ¥1,739</td></tr>
-      <tr><td data-l="路线"><b>FPGA</b></td><td data-l="主力型号"><b>AMD Kria KV260</b></td><td data-l="配置">Vision AI 入门套件</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0">合格：套件自带 4×USB 3.0 口</td><td data-l="DIC 适用性"><b>可用：</b>须自研算法</td><td class="price mono" data-l="人民币价">¥2,547.31</td><td data-l="状态"><span class="tag ok">有货</span> 含税，得捷中国现货 105 件</td></tr>
-    </tbody>
-  </table>
-  <div class="lowest"><b>主机最低起步价：</b>Mini PC <b class="mono">¥1,799 起</b>（零刻 EQi13，中国官网在售）&nbsp;·&nbsp;树莓派 <b class="mono">¥570</b>（Pi 5 1GB，微雪）&nbsp;·&nbsp;FPGA <b class="mono">¥2,547.31</b>（KV260，得捷中国现货 105 件）</div>
-</div>
+      <tr><td data-l="型号"><b>零刻 EQi13</b></td><td data-l="内存"><b>16GB DDR4</b></td><td class="price mono" data-l="人民币价">¥1,799 起</td><td data-l="DIC 适用性"><b>推荐：</b>性价比首选</td></tr>
+      <tr><td data-l="型号"><b>零刻 SER8</b></td><td data-l="内存"><b>自配（最大256GB）</b></td><td class="price mono" data-l="人民币价">¥1,899 实付</td><td data-l="DIC 适用性"><b>推荐：</b>算力足</td></tr>
+      <tr><td data-l="型号"><b>零刻 GTi15 Ultra</b></td><td data-l="内存"><b>自配（最大128GB）</b></td><td class="price mono" data-l="人民币价">¥4,099 起</td><td data-l="DIC 适用性"><b>推荐：</b>重载首选</td></tr>
+      <tr><td data-l="型号"><b>零刻 SER9 MAX</b></td><td data-l="内存"><b>32GB DDR5</b></td><td class="price mono" data-l="人民币价">¥7,959</td><td data-l="DIC 适用性"><b>推荐：</b>算力足</td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 5 8GB</b></td><td data-l="内存"><b>8GB</b></td><td class="price mono" data-l="人民币价">¥1,447.18</td><td data-l="DIC 适用性"><b>推荐：</b>性价比首选</td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 5 16GB</b></td><td data-l="内存"><b>16GB</b></td><td class="price mono" data-l="人民币价">¥3,099</td><td data-l="DIC 适用性"><b>推荐：</b>内存足</td></tr>
+      <tr><td data-l="型号"><b>KV260</b></td><td data-l="内存"><b>4GB</b></td><td class="price mono" data-l="人民币价">¥2,547.31</td><td data-l="DIC 适用性"><b>可用：</b>须自研算法</td></tr>
+    </tbody></table></div>
+  <div class="scope" style="margin-top:10px"><p><b>注意：</b>最低起点是表二里的零刻 EQ12 N100 准系统 ¥795（需自配内存硬盘）；SER9 MAX 官网 ¥7,959 疑似虚高，下单前先比京东实时价。</p></div>
+</section>
+<div class="sec-head" style="margin-top:28px"><h2 id="detail-h">表二 · 明细</h2><p>三个分表与表一同源，价格、内存、USB、DIC 适用性一字未动；多的是配置、来源、状态。</p></div>
 <section aria-labelledby="mini-h">
-  <div class="sec-head"><h2 id="mini-h">明细一 · Mini PC</h2><p>来源：中国官网（零刻 bee-link.com.cn）与淘宝商品页显示价。铭凡、极摩客、积核无中国人民币官网店。</p></div>
+  <div class="sec-head"><h2 id="mini-h">Mini PC</h2><p>来源：中国官网（零刻 bee-link.com.cn）与淘宝商品页显示价。铭凡、极摩客、积核无中国人民币官网店。</p></div>
   <div class="shell"><table class="dt" id="table-mini">
     <thead>
       <tr><th>序号</th><th>型号</th><th>配置</th><th>内存</th><th>USB 3.0 情况</th><th>DIC 适用性</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
@@ -76,7 +75,7 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
       </tbody></table></div>
 </section>
 <section aria-labelledby="pi-h">
-  <div class="sec-head"><h2 id="pi-h">明细二 · 树莓派</h2><p>来源：微雪中国站、e络盟中国站；淘宝价仅作显示价记录。</p></div>
+  <div class="sec-head"><h2 id="pi-h">树莓派</h2><p>来源：微雪中国站、e络盟中国站；淘宝价仅作显示价记录。</p></div>
   <div class="shell"><table class="dt" id="table-pi">
     <thead>
       <tr><th>序号</th><th>型号</th><th>配置</th><th>内存</th><th>USB 3.0 情况</th><th>DIC 适用性</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
@@ -92,7 +91,7 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
       </tbody></table></div>
 </section>
 <section aria-labelledby="fpga-h">
-  <div class="sec-head"><h2 id="fpga-h">明细三 · FPGA（AMD Kria）</h2><p>来源：element14 中国、DigiKey 中国（得捷），价格含税。</p></div>
+  <div class="sec-head"><h2 id="fpga-h">FPGA（AMD Kria）</h2><p>来源：element14 中国、DigiKey 中国（得捷），价格含税。</p></div>
   <div class="shell"><table class="dt" id="table-fpga">
     <thead>
       <tr><th>序号</th><th>型号</th><th>配置</th><th>内存</th><th>USB 3.0 情况</th><th>DIC 适用性</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
@@ -155,9 +154,27 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
 </section>
 <footer>报价日期：2026-11-29 · 价格核查日期：2026-11-29 · 本单仅含主机本身，不含相机、镜头、光源、标定板与软件。库存与价格以下单时渠道页面为准。</footer>
 </div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js"></script>
 <script>
-(function(){var btn=document.getElementById('btn-export');var st=document.getElementById('export-status');btn.addEventListener('click',function(){st.classList.remove('err');if(typeof XLSX==='undefined'){st.textContent='导出组件未加载，请检查网络后重试。';st.classList.add('err');return}btn.disabled=true;st.textContent='正在生成…';try{var wb=XLSX.utils.book_new();var defs=[['table-summary','总价汇总',[10,22,14,10,44,24,14,22]],['table-mini','MiniPC',[6,26,30,12,44,24,18,26,18]],['table-pi','树莓派',[6,26,34,10,40,24,30,26,18]],['table-fpga','FPGA',[6,24,36,10,28,24,30,26,22]],['table-ref','非主力参考',[34,10,16,24,90]],['table-cantbuy','不能买已下架',[34,80]]];defs.forEach(function(d){var t=document.getElementById(d[0]);var ws=XLSX.utils.table_to_sheet(t);if(d[2])ws['!cols']=d[2].map(function(w){return{wch:w}});XLSX.utils.book_append_sheet(wb,ws,d[1])});XLSX.writeFile(wb,'便携式DIC系统主机报价单-2026-11-29-v5.xlsx');st.textContent='已导出 Excel（含总价汇总、三张明细表、非主力参考与不能买已下架）。'}catch(e){st.textContent='导出失败，请重试。';st.classList.add('err')}finally{btn.disabled=false}})})();
+(function(){var btn=document.getElementById('btn-export');var st=document.getElementById('export-status');
+function textWidth(s){var w=0;for(var ch of String(s==null?'':s)){var c=ch.codePointAt(0);w+=(c>255||c===0x3000)?2:1;}return w;}
+btn.addEventListener('click',async function(){st.classList.remove('err');if(typeof ExcelJS==='undefined'){st.textContent='导出组件未加载，请检查网络后重试。';st.classList.add('err');return;}btn.disabled=true;st.textContent='正在生成…';try{
+var wb=new ExcelJS.Workbook();wb.creator='便携式 DIC 系统主机报价单';
+var defs=[['table-quick','选型速览'],['table-mini','MiniPC'],['table-pi','树莓派'],['table-fpga','FPGA'],['table-ref','非主力参考'],['table-cantbuy','不能买已下架']];
+for(var k=0;k<defs.length;k++){var t=document.getElementById(defs[k][0]);if(!t)continue;var ws=wb.addWorksheet(defs[k][1]);
+var rows=t.querySelectorAll('tr');var grid=[];
+for(var r=0;r<rows.length;r++){var cells=rows[r].querySelectorAll('th,td');var vals=[];for(var c=0;c<cells.length;c++){vals.push(cells[c].textContent.replace(/\s+/g,' ').trim());}grid.push(vals);}
+var ncols=0;for(var i=0;i<grid.length;i++){if(grid[i].length>ncols)ncols=grid[i].length;}
+var widths=[];for(var c=0;c<ncols;c++){var mx=0;for(var r=0;r<grid.length;r++){if(grid[r][c]!=null)mx=Math.max(mx,textWidth(grid[r][c]));}widths.push(mx+2);}
+ws.columns=widths.map(function(w){return{width:w};});
+for(var r=0;r<grid.length;r++){var row=ws.getRow(r+1);var maxLines=1;
+for(var c=0;c<grid[r].length;c++){var cell=row.getCell(c+1);cell.value=grid[r][c];var w=textWidth(grid[r][c]);var lines=Math.max(1,Math.ceil(w/Math.max(widths[c],1)));if(lines>maxLines)maxLines=lines;
+cell.font={name:'微软雅黑',size:11,bold:(r===0)};cell.alignment={wrapText:true,vertical:'top'};}
+row.height=Math.max(18,maxLines*15);}
+}
+var buf=await wb.xlsx.writeBuffer();var blob=new Blob([buf],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='便携式DIC系统主机报价单-2026-11-29-v6.xlsx';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+st.textContent='已导出 Excel（含选型速览、三张明细表、非主力参考与不能买已下架）。';}catch(e){st.textContent='导出失败，请重试。';st.classList.add('err');}finally{btn.disabled=false;}})})();
 </script>
 </body>
 </html>
