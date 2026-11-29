@@ -38,22 +38,22 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
   <div class="doc-kicker">报价单 · 主机部分</div>
   <h1>便携式 DIC 系统主机报价单</h1>
   <div class="meta"><span>报价日期：<b>2026-11-29</b></span><span>适用范围：<b>仅主机本身</b>（Mini PC / 树莓派 / FPGA 三条路线）</span><span>币种：<b>人民币</b></span></div>
-  <div class="scope"><p><b>先看总价：</b>下方汇总卡就是结论。全部型号、来源与不推荐在后面分表里。正表只列现在国内能买、有货的型号，按价从低到高；不能买的收到表末“不能买 / 已下架”一节，一行一句话写清原因；非主力型号收到“非主力参考”一节。分销商中国站“现货”很多是全球仓（新加坡 / 英国 / 美国仓）面向中国站点的可售库存，清关加 3–6 个工作日；只有 e络盟标“上海仓”的才是真国内仓现货。价格为 2026-11-29 不登录核查：零刻中国官网、微雪、e络盟中国、得捷中国；不编价，不拿美元换算冒充人民币价。本次按便宜优先核价，贵档未追最新高价。</p></div>
+  <div class="scope"><p><b>先看总价：</b>下方汇总卡就是结论。全部型号、来源与不推荐在后面分表里。正表只列现在国内能买、有货的型号，按价从低到高；不能买的收到表末“不能买 / 已下架”一节，一行一句话写清原因；非主力型号收到“非主力参考”一节。分销商“现货”多为全球仓，清关加 3–6 个工作日；只有 e络盟“上海仓”是真国内仓。价格为 2026-11-29 不登录核查：零刻中国官网、微雪、e络盟中国、得捷中国；不编价，不拿美元换算冒充人民币价。本次按便宜优先核价，贵档未追最新高价。新增内存、DIC 适用性两列。</p></div>
 </header>
 <div class="summary" aria-labelledby="sum-h">
   <div class="summary-head">
     <div><h2 id="sum-h">总价汇总（主力档）</h2><p>每条路线只列一个主力档，先看这一张就够定预算。</p></div>
     <div style="display:flex;flex-direction:column;gap:6px;align-items:flex-end">
-      <button type="button" class="export-btn" id="btn-export"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>导出 Excel（全部三张表）</button>
+      <button type="button" class="export-btn" id="btn-export"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>导出 Excel（全部表）</button>
       <span class="export-status" id="export-status" role="status" aria-live="polite"></span>
     </div>
   </div>
   <table class="sum" id="table-summary">
-    <thead><tr><th>路线</th><th>主力型号</th><th>配置</th><th>USB 3.0</th><th>人民币价</th><th>状态</th></tr></thead>
+    <thead><tr><th>路线</th><th>主力型号</th><th>配置</th><th>内存</th><th>USB 3.0</th><th>DIC 适用性</th><th>人民币价</th><th>状态</th></tr></thead>
     <tbody>
-      <tr><td data-l="路线"><b>Mini PC</b></td><td data-l="主力型号"><b>零刻 EQi13</b></td><td data-l="配置">13420H</td><td data-l="USB 3.0">合格：3×USB-A 3.2 10Gbps + 1×USB-C 10Gbps，共 4 个 ≥USB 3.0 口</td><td class="price mono" data-l="人民币价">¥1,799</td><td data-l="状态"><span class="tag ok">在售</span> 零刻中国官网</td></tr>
-      <tr><td data-l="路线"><b>树莓派</b></td><td data-l="主力型号"><b>Raspberry Pi 5</b></td><td data-l="配置">8GB</td><td data-l="USB 3.0">合格：内置 2×USB 3.0</td><td class="price mono" data-l="人民币价">¥1,447.18 起</td><td data-l="状态"><span class="tag ok">有货</span> e络盟含税价；微雪 ¥1,739</td></tr>
-      <tr><td data-l="路线"><b>FPGA</b></td><td data-l="主力型号"><b>AMD Kria KV260</b></td><td data-l="配置">Vision AI 入门套件</td><td data-l="USB 3.0">合格：套件自带 4×USB 3.0 口</td><td class="price mono" data-l="人民币价">¥2,547.31</td><td data-l="状态"><span class="tag ok">有货</span> 含税，得捷中国现货 105 件</td></tr>
+      <tr><td data-l="路线"><b>Mini PC</b></td><td data-l="主力型号"><b>零刻 EQi13</b></td><td data-l="配置">13420H</td><td data-l="内存"><b>16GB DDR4</b></td><td data-l="USB 3.0">合格：3×USB-A 3.2 10Gbps + 1×USB-C 10Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>推荐：</b>性价比首选</td><td class="price mono" data-l="人民币价">¥1,799</td><td data-l="状态"><span class="tag ok">在售</span> 零刻中国官网</td></tr>
+      <tr><td data-l="路线"><b>树莓派</b></td><td data-l="主力型号"><b>Raspberry Pi 5</b></td><td data-l="配置">8GB</td><td data-l="内存"><b>8GB</b></td><td data-l="USB 3.0">合格：内置 2×USB 3.0</td><td data-l="DIC 适用性"><b>推荐：</b>轻中量够用</td><td class="price mono" data-l="人民币价">¥1,447.18 起</td><td data-l="状态"><span class="tag ok">有货</span> e络盟含税价；微雪 ¥1,739</td></tr>
+      <tr><td data-l="路线"><b>FPGA</b></td><td data-l="主力型号"><b>AMD Kria KV260</b></td><td data-l="配置">Vision AI 入门套件</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0">合格：套件自带 4×USB 3.0 口</td><td data-l="DIC 适用性"><b>可用：</b>须自研算法</td><td class="price mono" data-l="人民币价">¥2,547.31</td><td data-l="状态"><span class="tag ok">有货</span> 含税，得捷中国现货 105 件</td></tr>
     </tbody>
   </table>
   <div class="lowest"><b>主机最低起步价：</b>Mini PC <b class="mono">¥1,799 起</b>（零刻 EQi13，中国官网在售）&nbsp;·&nbsp;树莓派 <b class="mono">¥570</b>（Pi 5 1GB，微雪）&nbsp;·&nbsp;FPGA <b class="mono">¥2,547.31</b>（KV260，得捷中国现货 105 件）</div>
@@ -62,58 +62,58 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
   <div class="sec-head"><h2 id="mini-h">明细一 · Mini PC</h2><p>来源：中国官网（零刻 bee-link.com.cn）与淘宝商品页显示价。铭凡、极摩客、积核无中国人民币官网店。</p></div>
   <div class="shell"><table class="dt" id="table-mini">
     <thead>
-      <tr><th>序号</th><th>型号</th><th>配置</th><th>USB 3.0 情况</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
+      <tr><th>序号</th><th>型号</th><th>配置</th><th>内存</th><th>USB 3.0 情况</th><th>DIC 适用性</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
     </thead>
     <tbody>
-      <tr><td class="n">1</td><td data-l="型号"><b>零刻 EQ12 N100 准系统</b></td><td data-l="配置">N100 · 准系统，需自配内存硬盘</td><td data-l="USB 3.0 情况">合格：3×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps，共 4 个 ≥USB 3.0 口</td><td class="price mono" data-l="人民币价">¥795<span class="sub"><b>全场最便宜起点；券后 ¥753–775，整机 8G/500G 约 ¥1,185（单来源）。</b></span></td><td data-l="来源">京东零刻电脑办公旗舰店（转述，单来源）</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">2</td><td data-l="型号"><b>零刻 EQi13</b></td><td data-l="配置">13420H</td><td data-l="USB 3.0 情况">合格：3×USB-A 3.2 10Gbps + 1×USB-C 10Gbps，共 4 个 ≥USB 3.0 口</td><td class="price mono" data-l="人民币价">¥1,799 起<span class="sub"><b>能直接用的最便宜整机。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">3</td><td data-l="型号"><b>零刻 SER8</b></td><td data-l="配置">8745HS，准系统档</td><td data-l="USB 3.0 情况">合格：2×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps + 1×USB4 40Gbps，共 4 个 ≥USB 3.0 口</td><td class="price mono" data-l="人民币价">¥1,899 实付<span class="sub"><b>京东实付 ¥1,899（现售 ¥2,049）；官网 ¥2,109 缺货，只能走京东。</b></span></td><td data-l="来源">京东（转述）</td><td data-l="状态"><span class="tag ok">在售</span> 京东有货</td></tr>
-      <tr><td class="n">4</td><td data-l="型号"><b>零刻 EQ mini</b></td><td data-l="配置">304</td><td data-l="USB 3.0 情况">合格：1×USB-A 3.2 10Gbps + 1×USB-C 10Gbps + 2×雷电 4 40Gbps，共 4 个 ≥USB 3.0 口（Core 3 304 版）</td><td class="price mono" data-l="人民币价">¥2,899<span class="sub"><b>已纠错：原 ¥2,599 过时，现价涨 ¥300。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">5</td><td data-l="型号"><b>零刻 ME Pro</b></td><td data-l="配置">四盘位，N150</td><td data-l="USB 3.0 情况">合格：1×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps，共 2 个 ≥USB 3.0 口</td><td class="price mono" data-l="人民币价">¥2,899<span class="sub"><b>已纠错：原 ¥2,699 是飞牛 EVO4 的价。</b></span></td><td data-l="来源">京东 / 天猫在售</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">6</td><td data-l="型号"><b>零刻 SER9 / SER9 Pro</b></td><td data-l="配置">H255（淘宝页未分 SKU）</td><td data-l="USB 3.0 情况">合格：2×USB 3.2 10Gbps + 1×USB4 + 1×Type-C，共 4 个 ≥USB 3.0 口</td><td class="price mono" data-l="人民币价">¥3,999<span class="sub"><b>淘宝显示价，未分 SKU。</b></span></td><td data-l="来源">淘宝 · 零刻旗舰店（显示价）</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">7</td><td data-l="型号"><b>零刻 GTi15 Ultra</b></td><td data-l="配置">285H</td><td data-l="USB 3.0 情况">合格：3×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps + 1×USB4 40Gbps，共 5 个 ≥USB 3.0 口</td><td class="price mono" data-l="人民币价">¥4,099 起<span class="sub"><b>官网准系统起价。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">8</td><td data-l="型号"><b>零刻 SER9 MAX</b></td><td data-l="配置">H255，32G+1TB</td><td data-l="USB 3.0 情况">合格：2×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps + 1×USB4 40Gbps，共 4 个 ≥USB 3.0 口</td><td class="price mono" data-l="人民币价">¥7,959<span class="sub"><b>贵档，官网价疑似虚高；京东自营同配旧价 ¥4,499，下单前先比京东实时价。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">1</td><td data-l="型号"><b>零刻 EQ12 N100 准系统</b></td><td data-l="配置">N100 · 准系统，需自配内存硬盘</td><td data-l="内存"><b>查不到</b></td><td data-l="USB 3.0 情况">合格：3×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>可用：</b>仅轻量</td><td class="price mono" data-l="人民币价">¥795<span class="sub"><b>全场最便宜起点；券后 ¥753–775，整机 8G/500G 约 ¥1,185（单来源）。</b></span></td><td data-l="来源">京东零刻电脑办公旗舰店（转述，单来源）</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">2</td><td data-l="型号"><b>零刻 EQi13</b></td><td data-l="配置">13420H</td><td data-l="内存"><b>16GB DDR4</b></td><td data-l="USB 3.0 情况">合格：3×USB-A 3.2 10Gbps + 1×USB-C 10Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>推荐：</b>性价比首选</td><td class="price mono" data-l="人民币价">¥1,799 起<span class="sub"><b>能直接用的最便宜整机。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">3</td><td data-l="型号"><b>零刻 SER8</b></td><td data-l="配置">8745HS，准系统档</td><td data-l="内存"><b>自配（最大256GB）</b></td><td data-l="USB 3.0 情况">合格：2×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps + 1×USB4 40Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>推荐：</b>算力足</td><td class="price mono" data-l="人民币价">¥1,899 实付<span class="sub"><b>京东实付 ¥1,899（现售 ¥2,049）；官网 ¥2,109 缺货，只能走京东。</b></span></td><td data-l="来源">京东（转述）</td><td data-l="状态"><span class="tag ok">在售</span> 京东有货</td></tr>
+      <tr><td class="n">4</td><td data-l="型号"><b>零刻 EQ mini</b></td><td data-l="配置">304</td><td data-l="内存"><b>12GB 板载</b></td><td data-l="USB 3.0 情况">合格：1×USB-A 3.2 10Gbps + 1×USB-C 10Gbps + 2×雷电 4 40Gbps，共 4 个 ≥USB 3.0 口（Core 3 304 版）</td><td data-l="DIC 适用性"><b>可用：</b>仅中等图幅</td><td class="price mono" data-l="人民币价">¥2,899<span class="sub"><b>已纠错：原 ¥2,599 过时，现价涨 ¥300。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">5</td><td data-l="型号"><b>零刻 ME Pro</b></td><td data-l="配置">四盘位，N150</td><td data-l="内存"><b>16GB 板载</b></td><td data-l="USB 3.0 情况">合格：1×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps，共 2 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>可用：</b>存图为主</td><td class="price mono" data-l="人民币价">¥2,899<span class="sub"><b>已纠错：原 ¥2,699 是飞牛 EVO4 的价。</b></span></td><td data-l="来源">京东 / 天猫在售</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">6</td><td data-l="型号"><b>零刻 SER9 / SER9 Pro</b></td><td data-l="配置">H255（淘宝页未分 SKU）</td><td data-l="内存"><b>32GB LPDDR5x</b></td><td data-l="USB 3.0 情况">合格：2×USB 3.2 10Gbps + 1×USB4 + 1×Type-C，共 4 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>推荐：</b>算力足</td><td class="price mono" data-l="人民币价">¥3,999<span class="sub"><b>淘宝显示价，未分 SKU。</b></span></td><td data-l="来源">淘宝 · 零刻旗舰店（显示价）</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">7</td><td data-l="型号"><b>零刻 GTi15 Ultra</b></td><td data-l="配置">285H</td><td data-l="内存"><b>自配（最大128GB）</b></td><td data-l="USB 3.0 情况">合格：3×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps + 1×USB4 40Gbps，共 5 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>推荐：</b>重载首选</td><td class="price mono" data-l="人民币价">¥4,099 起<span class="sub"><b>官网准系统起价。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">8</td><td data-l="型号"><b>零刻 SER9 MAX</b></td><td data-l="配置">H255，32G+1TB</td><td data-l="内存"><b>32GB DDR5</b></td><td data-l="USB 3.0 情况">合格：2×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps + 1×USB4 40Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>推荐：</b>算力足</td><td class="price mono" data-l="人民币价">¥7,959<span class="sub"><b>贵档，官网价疑似虚高；京东自营同配旧价 ¥4,499，下单前先比京东实时价。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
       </tbody></table></div>
 </section>
 <section aria-labelledby="pi-h">
   <div class="sec-head"><h2 id="pi-h">明细二 · 树莓派</h2><p>来源：微雪中国站、e络盟中国站；淘宝价仅作显示价记录。</p></div>
   <div class="shell"><table class="dt" id="table-pi">
     <thead>
-      <tr><th>序号</th><th>型号</th><th>配置</th><th>USB 3.0 情况</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
+      <tr><th>序号</th><th>型号</th><th>配置</th><th>内存</th><th>USB 3.0 情况</th><th>DIC 适用性</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
     </thead>
     <tbody>
-      <tr><td class="n">1</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">1GB</td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td class="price mono" data-l="人民币价">¥570<span class="sub"><b>单来源；1GB 跑 DIC 大概率不够用。</b></span></td><td data-l="来源">微雪中国站</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">2</td><td data-l="型号"><b>Raspberry Pi 4B</b></td><td data-l="配置">4GB</td><td data-l="USB 3.0 情况">内置 2×USB 3.0（双口共享带宽）</td><td class="price mono" data-l="人民币价">¥826.99<span class="sub"><b>得捷比微雪便宜：得捷 ¥826.99，微雪 ¥999。</b></span></td><td data-l="来源">得捷中国 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
-      <tr><td class="n">3</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">4GB</td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td class="price mono" data-l="人民币价">¥909.66<span class="sub"><b>e络盟上海仓仅 5 件次日达；微雪 ¥1,299。</b></span></td><td data-l="来源">e络盟中国站 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
-      <tr><td class="n">4</td><td data-l="型号"><b>Compute Module 5（CM5104032）</b></td><td data-l="配置">4GB + 32GB，有 WiFi（注意：不是 8GB+32GB）</td><td data-l="USB 3.0 情况">本体引出 2×USB 3.0，须配载板</td><td class="price mono" data-l="人民币价">¥1,359<span class="sub"><b>单来源。</b></span></td><td data-l="来源">微雪中国站</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">5</td><td data-l="型号"><b>Raspberry Pi 4B</b></td><td data-l="配置">8GB</td><td data-l="USB 3.0 情况">内置 2×USB 3.0（双口共享带宽）</td><td class="price mono" data-l="人民币价">¥1,364.54<span class="sub"><b>得捷比微雪便宜：得捷 ¥1,364.54，微雪 ¥1,399。</b></span></td><td data-l="来源">得捷中国 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
-      <tr><td class="n">6</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">8GB</td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td class="price mono" data-l="人民币价">¥1,447.18<span class="sub"><b>双来源核实，Pi 性价比首选；得捷 ¥1,447.24，微雪 ¥1,739。</b></span></td><td data-l="来源">e络盟中国站 / 得捷中国 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
-      <tr><td class="n">7</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">16GB</td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td class="price mono" data-l="人民币价">¥3,099<span class="sub"><b>微雪仍是今日最便宜；e络盟 ¥3,183.79，得捷 ¥3,199.80。</b></span></td><td data-l="来源">微雪中国站 / e络盟中国站 / 得捷中国</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">1</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">1GB</td><td data-l="内存"><b>1GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td data-l="DIC 适用性"><b>不推荐：</b>内存不够</td><td class="price mono" data-l="人民币价">¥570<span class="sub"><b>单来源；1GB 跑 DIC 大概率不够用。</b></span></td><td data-l="来源">微雪中国站</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">2</td><td data-l="型号"><b>Raspberry Pi 4B</b></td><td data-l="配置">4GB</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0（双口共享带宽）</td><td data-l="DIC 适用性"><b>可用：</b>仅小图</td><td class="price mono" data-l="人民币价">¥826.99<span class="sub"><b>得捷比微雪便宜：得捷 ¥826.99，微雪 ¥999。</b></span></td><td data-l="来源">得捷中国 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
+      <tr><td class="n">3</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">4GB</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td data-l="DIC 适用性"><b>可用：</b>仅轻量</td><td class="price mono" data-l="人民币价">¥909.66<span class="sub"><b>e络盟上海仓仅 5 件次日达；微雪 ¥1,299。</b></span></td><td data-l="来源">e络盟中国站 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
+      <tr><td class="n">4</td><td data-l="型号"><b>Compute Module 5（CM5104032）</b></td><td data-l="配置">4GB + 32GB，有 WiFi（注意：不是 8GB+32GB）</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0 情况">本体引出 2×USB 3.0，须配载板</td><td data-l="DIC 适用性"><b>可用：</b>须配载板</td><td class="price mono" data-l="人民币价">¥1,359<span class="sub"><b>单来源。</b></span></td><td data-l="来源">微雪中国站</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">5</td><td data-l="型号"><b>Raspberry Pi 4B</b></td><td data-l="配置">8GB</td><td data-l="内存"><b>8GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0（双口共享带宽）</td><td data-l="DIC 适用性"><b>可用：</b>算力弱</td><td class="price mono" data-l="人民币价">¥1,364.54<span class="sub"><b>得捷比微雪便宜：得捷 ¥1,364.54，微雪 ¥1,399。</b></span></td><td data-l="来源">得捷中国 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
+      <tr><td class="n">6</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">8GB</td><td data-l="内存"><b>8GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td data-l="DIC 适用性"><b>推荐：</b>性价比首选</td><td class="price mono" data-l="人民币价">¥1,447.18<span class="sub"><b>双来源核实，Pi 性价比首选；得捷 ¥1,447.24，微雪 ¥1,739。</b></span></td><td data-l="来源">e络盟中国站 / 得捷中国 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
+      <tr><td class="n">7</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">16GB</td><td data-l="内存"><b>16GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td data-l="DIC 适用性"><b>推荐：</b>内存足</td><td class="price mono" data-l="人民币价">¥3,099<span class="sub"><b>微雪仍是今日最便宜；e络盟 ¥3,183.79，得捷 ¥3,199.80。</b></span></td><td data-l="来源">微雪中国站 / e络盟中国站 / 得捷中国</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
       </tbody></table></div>
 </section>
 <section aria-labelledby="fpga-h">
   <div class="sec-head"><h2 id="fpga-h">明细三 · FPGA（AMD Kria）</h2><p>来源：element14 中国、DigiKey 中国（得捷），价格含税。</p></div>
   <div class="shell"><table class="dt" id="table-fpga">
     <thead>
-      <tr><th>序号</th><th>型号</th><th>配置</th><th>USB 3.0 情况</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
+      <tr><th>序号</th><th>型号</th><th>配置</th><th>内存</th><th>USB 3.0 情况</th><th>DIC 适用性</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
     </thead>
     <tbody>
-      <tr><td class="n">1</td><td data-l="型号"><b>KV260</b></td><td data-l="配置">Vision AI 入门套件</td><td data-l="USB 3.0 情况">合格：套件自带 4×USB 3.0 口</td><td class="price mono" data-l="人民币价">¥2,547.31<span class="sub"><b>FPGA 首选；得捷现货 105 件，e络盟 ¥2,422.74 无现货。</b></span></td><td data-l="来源">得捷中国 / e络盟中国</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
-      <tr><td class="n">2</td><td data-l="型号"><b>K24 SOM 商用版</b></td><td data-l="配置">商用级 SOM（需另配载板）</td><td data-l="USB 3.0 情况">能：SOM 自带 2×USB 3.0，配带 USB 3.0 口的载板即有</td><td class="price mono" data-l="人民币价">¥2,584.35<span class="sub"><b>含税，得捷现货 14 件。</b></span></td><td data-l="来源">得捷中国</td><td data-l="状态"><span class="tag ok">有货</span> 14 件</td></tr>
-      <tr><td class="n">3</td><td data-l="型号"><b>KD240</b></td><td data-l="配置">电机控制开发套件</td><td data-l="USB 3.0 情况">合格：套件自带 2×USB 3.0 口</td><td class="price mono" data-l="人民币价">¥3,918.38<span class="sub"><b>含税；得捷 270 件。</b></span></td><td data-l="来源">得捷中国 / e络盟中国</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
+      <tr><td class="n">1</td><td data-l="型号"><b>KV260</b></td><td data-l="配置">Vision AI 入门套件</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0 情况">合格：套件自带 4×USB 3.0 口</td><td data-l="DIC 适用性"><b>可用：</b>须自研算法</td><td class="price mono" data-l="人民币价">¥2,547.31<span class="sub"><b>FPGA 首选；得捷现货 105 件，e络盟 ¥2,422.74 无现货。</b></span></td><td data-l="来源">得捷中国 / e络盟中国</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
+      <tr><td class="n">2</td><td data-l="型号"><b>K24 SOM 商用版</b></td><td data-l="配置">商用级 SOM（需另配载板）</td><td data-l="内存"><b>2GB</b></td><td data-l="USB 3.0 情况">能：SOM 自带 2×USB 3.0，配带 USB 3.0 口的载板即有</td><td data-l="DIC 适用性"><b>可用：</b>须配载板</td><td class="price mono" data-l="人民币价">¥2,584.35<span class="sub"><b>含税，得捷现货 14 件。</b></span></td><td data-l="来源">得捷中国</td><td data-l="状态"><span class="tag ok">有货</span> 14 件</td></tr>
+      <tr><td class="n">3</td><td data-l="型号"><b>KD240</b></td><td data-l="配置">电机控制开发套件</td><td data-l="内存"><b>2GB</b></td><td data-l="USB 3.0 情况">合格：套件自带 2×USB 3.0 口</td><td data-l="DIC 适用性"><b>不推荐：</b>不对口</td><td class="price mono" data-l="人民币价">¥3,918.38<span class="sub"><b>含税；得捷 270 件。</b></span></td><td data-l="来源">得捷中国 / e络盟中国</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
       </tbody></table></div>
 </section>
 <section aria-labelledby="ref-h">
   <div class="sec-head"><h2 id="ref-h">非主力参考</h2><p>以下型号能买但非主力，不占正表篇幅；一行一句话写清为什么不进正表。</p></div>
   <div class="shell"><table class="dt" id="table-ref">
-    <thead><tr><th>型号</th><th>人民币价</th><th>原因（一句话）</th></tr></thead>
+    <thead><tr><th>型号</th><th>内存</th><th>人民币价</th><th>DIC 适用性</th><th>原因（一句话）</th></tr></thead>
     <tbody>
-      <tr><td data-l="型号"><b>零刻 GTR9 Pro</b></td><td class="price mono" data-l="人民币价">¥26,999（395，128G）</td><td data-l="原因">贵档顶配，非性价比首选，官网在售；贵档只留 SER9 MAX 一行代表。</td></tr>
-      <tr><td data-l="型号"><b>Raspberry Pi 400 键盘一体机</b></td><td class="price mono" data-l="人民币价">¥593.88</td><td data-l="原因">键盘一体机，非主力；微雪列表在架，单品页未逐个点开。</td></tr>
-      <tr><td data-l="型号"><b>Raspberry Pi 4B 2GB</b></td><td class="price mono" data-l="人民币价">¥610</td><td data-l="原因">老款，非主力；微雪列表在架。</td></tr>
-      <tr><td data-l="型号"><b>Raspberry Pi 4B 3GB（微雪独家）</b></td><td class="price mono" data-l="人民币价">¥700</td><td data-l="原因">微雪独家，单来源，非主力。</td></tr>
-      <tr><td data-l="型号"><b>Raspberry Pi 500 键盘一体机</b></td><td class="price mono" data-l="人民币价">¥1,364</td><td data-l="原因">键盘一体机，非主力。</td></tr>
-      <tr><td data-l="型号"><b>Raspberry Pi 500+ 键盘一体机</b></td><td class="price mono" data-l="人民币价">¥3,094</td><td data-l="原因">键盘一体机，贵档，非主力。</td></tr>
+      <tr><td data-l="型号"><b>零刻 GTR9 Pro</b></td><td data-l="内存"><b>128GB</b></td><td class="price mono" data-l="人民币价">¥26,999（395，128G）</td><td data-l="DIC 适用性"><b>可用：</b>性能过剩</td><td data-l="原因">贵档顶配，非性价比首选，官网在售；贵档只留 SER9 MAX 一行代表。</td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 400（键盘一体机）</b></td><td data-l="内存"><b>4GB</b></td><td class="price mono" data-l="人民币价">¥593.88</td><td data-l="DIC 适用性"><b>不推荐：</b>键盘一体机</td><td data-l="原因">键盘一体机，非主力；微雪列表在架，单品页未逐个点开。</td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 4B 2GB</b></td><td data-l="内存"><b>2GB</b></td><td class="price mono" data-l="人民币价">¥610</td><td data-l="DIC 适用性"><b>不推荐：</b>内存不够</td><td data-l="原因">老款，非主力；微雪列表在架。</td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 4B 3GB（微雪独家）</b></td><td data-l="内存"><b>3GB</b></td><td class="price mono" data-l="人民币价">¥700</td><td data-l="DIC 适用性"><b>不推荐：</b>内存偏小</td><td data-l="原因">微雪独家，单来源，非主力。</td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 500（键盘一体机）</b></td><td data-l="内存"><b>8GB</b></td><td class="price mono" data-l="人民币价">¥1,364</td><td data-l="DIC 适用性"><b>不推荐：</b>键盘一体机</td><td data-l="原因">键盘一体机，非主力。</td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 500+（键盘一体机）</b></td><td data-l="内存"><b>16GB</b></td><td class="price mono" data-l="人民币价">¥3,094</td><td data-l="DIC 适用性"><b>不推荐：</b>键盘一体机</td><td data-l="原因">键盘一体机，贵档，非主力。</td></tr>
     </tbody></table></div>
 </section>
 <section aria-labelledby="cantbuy-h">
@@ -144,9 +144,9 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
     <li><b>淘宝显示价未分 SKU：</b>未登录无法选 SKU 分价，淘宝价不能等同于某一具体配置的成交价，仅作显示价记录；今日现货未证实的淘宝型号已收到表末“不能买 / 已下架”。</li>
     <li><b>旧帖价不当现价、美元价不换算：</b>本单未采用旧帖价；无人民币价的不换算、不当人民币现价，没有人民币价的直接不列入正表。</li>
     <li><b>USB 3.0 是采集硬条件：</b>接相机采集须 USB 3.0 以上；内置或外接扩展均可，无 USB 3.0 且无扩展途径的型号已标“不推荐”。</li>
-    <li><b>USB 3.0 一栏已逐行定死（2026-11-29）：</b>按厂商规格书 / 说明书逐行核过，Mini PC 全部内置 ≥USB 3.0 口，FPGA 套件自带 USB 3.0 口，SOM 凭自带 2×USB 3.0 配载板即有；本表不再写“待核实”，能就是能，不能就是不能。</li>
+    <li><b>USB 3.0 已逐行定死：</b>本表不再写“待核实”，能就是能，不能就是不能。</li>
     <li><b>FPGA -ED 版提醒：</b>-ED 版已停产不可订；在售的 -G 版能发中国，得捷中国 KV260 / KD240 / K24 均有现货可下单，无任何渠道显示 -G 版对中国禁售。</li>
-    <li><b>来源列只写渠道名：</b>商品链接列已删，不贴长链接；要下单按来源列的渠道名去官网 / 分销商站找对应型号。</li>
+    <li><b>内存列：</b>只写容量，准系统写最大支持；查不到的写“查不到”。</li><li><b>DIC 适用性列：</b>分推荐 / 可用 / 不推荐，一句话。</li><li><b>来源列只写渠道名：</b>商品链接列已删，不贴长链接；要下单按来源列的渠道名去官网 / 分销商站找对应型号。</li>
   </ul></div>
 </section>
 <section aria-labelledby="software-h">
@@ -157,7 +157,7 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <script>
-(function(){var btn=document.getElementById('btn-export');var st=document.getElementById('export-status');btn.addEventListener('click',function(){st.classList.remove('err');if(typeof XLSX==='undefined'){st.textContent='导出组件未加载，请检查网络后重试。';st.classList.add('err');return}btn.disabled=true;st.textContent='正在生成…';try{var wb=XLSX.utils.book_new();var defs=[['table-summary','总价汇总',null],['table-mini','MiniPC',[6,26,30,44,18,26,18]],['table-pi','树莓派',[6,26,34,40,30,26,18]],['table-fpga','FPGA',[6,24,36,28,30,26,22]],['table-ref','非主力参考',[34,16,90]],['table-cantbuy','不能买已下架',[34,80]]];defs.forEach(function(d){var t=document.getElementById(d[0]);var ws=XLSX.utils.table_to_sheet(t);if(d[2])ws['!cols']=d[2].map(function(w){return{wch:w}});XLSX.utils.book_append_sheet(wb,ws,d[1])});XLSX.writeFile(wb,'便携式DIC系统主机报价单-2026-11-29-v2.xlsx');st.textContent='已导出 Excel（含总价汇总与三张明细表）。'}catch(e){st.textContent='导出失败，请重试。';st.classList.add('err')}finally{btn.disabled=false}})})();
+(function(){var btn=document.getElementById('btn-export');var st=document.getElementById('export-status');btn.addEventListener('click',function(){st.classList.remove('err');if(typeof XLSX==='undefined'){st.textContent='导出组件未加载，请检查网络后重试。';st.classList.add('err');return}btn.disabled=true;st.textContent='正在生成…';try{var wb=XLSX.utils.book_new();var defs=[['table-summary','总价汇总',[10,22,14,10,44,24,14,22]],['table-mini','MiniPC',[6,26,30,12,44,24,18,26,18]],['table-pi','树莓派',[6,26,34,10,40,24,30,26,18]],['table-fpga','FPGA',[6,24,36,10,28,24,30,26,22]],['table-ref','非主力参考',[34,10,16,24,90]],['table-cantbuy','不能买已下架',[34,80]]];defs.forEach(function(d){var t=document.getElementById(d[0]);var ws=XLSX.utils.table_to_sheet(t);if(d[2])ws['!cols']=d[2].map(function(w){return{wch:w}});XLSX.utils.book_append_sheet(wb,ws,d[1])});XLSX.writeFile(wb,'便携式DIC系统主机报价单-2026-11-29-v5.xlsx');st.textContent='已导出 Excel（含总价汇总、三张明细表、非主力参考与不能买已下架）。'}catch(e){st.textContent='导出失败，请重试。';st.classList.add('err')}finally{btn.disabled=false}})})();
 </script>
 </body>
 </html>
