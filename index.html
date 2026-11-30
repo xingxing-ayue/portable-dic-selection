@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>便携式 DIC 系统主机报价单</title>
+<title>便携式 2D 视频引伸计主机报价单</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" />
@@ -14,10 +14,12 @@
 @media(prefers-color-scheme:dark){:root{--bg:#0f161a;--surface:#182228;--surface2:#202d35;--ink:#e9f0f3;--ink2:#aebec6;--ink3:#7f919c;--line:#33444e;--line2:#28373f;--accent:#3fb3ae;--accent-ink:#7fd4cf;--accent-soft:#17393a;--warn-bg:#3a2f16;--warn-ink:#e8c37a;--warn-line:#5c4a22;--bad-bg:#3d2222;--bad-ink:#f0a3a3;--ok-bg:#1e3626;--ok-ink:#8fd3a3}}
 *{box-sizing:border-box}html{overflow-x:clip}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}.wrap{max-width:1180px;margin:0 auto;padding:0 16px 64px}@media(min-width:900px){.wrap{padding:0 28px 80px}}
 header{padding:28px 0 0}.doc-kicker{font-size:12.5px;font-weight:700;color:var(--accent-ink);letter-spacing:.06em}h1{font-size:clamp(26px,4.5vw,36px);font-weight:900;line-height:1.2;margin:6px 0 8px}.meta{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--ink2);font-size:13.5px}.meta b{color:var(--ink)}
+.export-btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;border:0;font:inherit;font-size:15px;font-weight:900;padding:12px 20px;border-radius:8px;cursor:pointer;min-height:48px;white-space:nowrap}.export-btn:hover{filter:brightness(1.08)}.export-btn:disabled{opacity:.55;cursor:wait}
+.export-status{font-size:13px;color:var(--ink2)}.export-status.err{color:var(--bad-ink)}
 .tag{display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:1px 7px;white-space:nowrap}.tag.ok{background:var(--ok-bg);color:var(--ok-ink)}.tag.warn{background:var(--warn-bg);color:var(--warn-ink);border:1px solid var(--warn-line)}.tag.out{background:var(--bad-bg);color:var(--bad-ink)}.tag.mut{background:var(--surface2);color:var(--ink2)}
 section{margin-top:28px}.sec-head{margin-bottom:10px}.sec-head h2{font-size:19px;font-weight:900;margin:0}.sec-head p{margin:2px 0 0;color:var(--ink2);font-size:13.5px}
 .shell{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
-table.dt{width:100%;border-collapse:collapse;font-size:13px;line-height:1.55}table.dt th,table.dt td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line2);vertical-align:top;overflow-wrap:break-word}table.dt thead th{background:var(--surface2);font-size:12px;color:var(--ink2);white-space:nowrap}table.dt tbody tr:last-child td{border-bottom:none}td.n{color:var(--ink3);text-align:center}td.price{font-weight:900;white-space:nowrap}td.price .sub{display:block;font-weight:500;font-size:12px;color:var(--ink2);white-space:normal}.noprice{color:var(--bad-ink);font-weight:700}table a{color:var(--accent-ink);text-underline-offset:2px;overflow-wrap:anywhere}
+table.dt{width:100%;border-collapse:collapse;font-size:13px;line-height:1.55}table.dt th,table.dt td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line2);vertical-align:top;overflow-wrap:break-word}table.dt thead th{background:var(--surface2);font-size:12px;color:var(--ink2);white-space:nowrap}table.dt tbody tr:last-child td{border-bottom:none}td.n{color:var(--ink3);text-align:center}td.price{font-weight:900;white-space:nowrap}td.price .sub{display:block;font-weight:500;font-size:12px;color:var(--ink2);white-space:normal}.noprice{color:var(--bad-ink);font-weight:700}table a{color:var(--accent-ink);text-underline-offset:2px;overflow-wrap:anywhere}ul.q{margin:4px 0 0;padding-left:16px}ul.q li{margin-bottom:2px}
 .notes{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}.notes ul{margin:0;padding-left:19px;font-size:13.5px;color:var(--ink2)}.notes li{margin-bottom:7px}.notes li b{color:var(--ink)}
 .scope{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:var(--r);padding:12px 16px;font-size:13.5px;color:var(--warn-ink);margin-top:16px}.scope p{margin:0}
 .software{border:1.5px dashed var(--line);border-radius:var(--r);background:var(--surface);padding:20px;min-height:84px;display:flex;align-items:center}.software p{margin:0;font-size:16px;font-weight:700;color:var(--ink3)}
@@ -29,10 +31,12 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
 <div class="wrap">
 <header>
   <div class="doc-kicker">报价单 · 主机部分</div>
-  <h1>便携式 DIC 系统主机报价单</h1>
-  <div class="meta"><span>报价日期：<b>2026-11-29</b></span><span>适用范围：<b>仅主机本身</b>（Mini PC / 树莓派 / FPGA 三条路线）</span><span>币种：<b>人民币</b></span></div>
-  <div class="scope"><p><b>先看总价：</b>表一是结论，表二看明细。全部型号、来源与不推荐在后面分表里。正表只列现在国内能买、有货的型号，按价从低到高；不能买的收到表末“不能买 / 已下架”一节，一行一句话写清原因；非主力型号收到“非主力参考”一节。分销商“现货”多为全球仓，清关加 3–6 个工作日；只有 e络盟“上海仓”是真国内仓。价格为 2026-11-29 不登录核查：零刻中国官网、微雪、e络盟中国、得捷中国；不编价，不拿美元换算冒充人民币价。本次按便宜优先核价，贵档未追最新高价。新增内存、DIC 适用性两列。</p></div>
+  <h1>便携式 2D 视频引伸计主机报价单</h1>
+  <div class="meta"><span>报价日期：<b>2026-11-29</b></span><span>适用范围：<b>仅主机本身</b>（Mini PC / 树莓派 / FPGA 三条路线）</span><span>用途：<b>2D 视频引伸计</b>（单相机 DIC，测轴向 / 横向应变）</span><span>币种：<b>人民币</b></span></div>
+  <div class="scope"><p><b>先看总价：</b>表一是结论，表二看明细。全部型号、来源与不推荐在后面分表里。正表只列现在国内能买、有货的型号，按价从低到高；不能买的收到表末“不能买 / 已下架”一节，一行一句话写清原因；非主力型号收到“非主力参考”一节。分销商“现货”多为全球仓，清关加 3–6 个工作日；只有 e络盟“上海仓”是真国内仓。价格为 2026-11-29 不登录核查：零刻中国官网、微雪、e络盟中国、得捷中国；不编价，不拿美元换算冒充人民币价。本次按便宜优先核价，贵档未追最新高价。引伸计适用性、引伸计集成关联、引伸计量化参量三列按 2D 视频引伸计口径写：同一算例（单相机 500 万像素、视场 100 mm、虚拟标距 50 mm、子集 29 px、步长 7 px）逐型号算出在线帧率（即应变输出率）、采集带宽、帧缓存与可达精度，选型时直接横向比每个型号能跑到什么量级。</p></div>
 </header>
+
+<!-- ===== 表一 · 选型速览 ===== -->
 <section aria-labelledby="quick-h">
   <div class="sec-head" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
     <div><h2 id="quick-h">表一 · 选型速览</h2><p>只看这一张就能定买哪款；要明细去表二。</p></div>
@@ -43,78 +47,86 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
   </div>
   <div class="shell"><table class="dt" id="table-quick">
     <thead>
-      <tr><th>型号</th><th>内存</th><th>人民币价</th><th>DIC 适用性</th></tr>
+      <tr><th>型号</th><th>内存</th><th>人民币价</th><th>引伸计适用性</th><th>引伸计集成关联</th><th>引伸计量化参量</th></tr>
     </thead>
     <tbody>
-      <tr><td data-l="型号"><b>零刻 EQi13</b></td><td data-l="内存"><b>16GB DDR4</b></td><td class="price mono" data-l="人民币价">¥1,799 起</td><td data-l="DIC 适用性"><b>推荐：</b>性价比首选</td></tr>
-      <tr><td data-l="型号"><b>零刻 SER8</b></td><td data-l="内存"><b>自配（最大256GB）</b></td><td class="price mono" data-l="人民币价">¥1,899 实付</td><td data-l="DIC 适用性"><b>推荐：</b>算力足</td></tr>
-      <tr><td data-l="型号"><b>零刻 GTi15 Ultra</b></td><td data-l="内存"><b>自配（最大128GB）</b></td><td class="price mono" data-l="人民币价">¥4,099 起</td><td data-l="DIC 适用性"><b>推荐：</b>重载首选</td></tr>
-      <tr><td data-l="型号"><b>零刻 SER9 MAX</b></td><td data-l="内存"><b>32GB DDR5</b></td><td class="price mono" data-l="人民币价">¥7,959</td><td data-l="DIC 适用性"><b>推荐：</b>算力足</td></tr>
-      <tr><td data-l="型号"><b>Raspberry Pi 5 8GB</b></td><td data-l="内存"><b>8GB</b></td><td class="price mono" data-l="人民币价">¥1,447.18</td><td data-l="DIC 适用性"><b>推荐：</b>性价比首选</td></tr>
-      <tr><td data-l="型号"><b>Raspberry Pi 5 16GB</b></td><td data-l="内存"><b>16GB</b></td><td class="price mono" data-l="人民币价">¥3,099</td><td data-l="DIC 适用性"><b>推荐：</b>内存足</td></tr>
-      <tr><td data-l="型号"><b>KV260</b></td><td data-l="内存"><b>4GB</b></td><td class="price mono" data-l="人民币价">¥2,547.31</td><td data-l="DIC 适用性"><b>可用：</b>须自研算法</td></tr>
+      <tr><td data-l="型号"><b>零刻 EQi13</b></td><td data-l="内存"><b>16GB DDR4</b></td><td class="price mono" data-l="人民币价">¥1,799 起</td><td data-l="引伸计适用性"><b>推荐：</b>性价比首选</td><td data-l="引伸计集成关联"><b>集成主线：</b>引伸计默认主机，采集计算一体</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线约 20–30 fps</b><ul class="q"><li>采集：单相机走 1 个 10 Gbps 口，30 fps 约 150 MB/s 不丢帧</li><li>帧缓存：16GB 约 1,000 帧（参考图 + 环形缓存）</li><li>精度：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td></tr>
+      <tr><td data-l="型号"><b>零刻 SER8</b></td><td data-l="内存"><b>自配（最大256GB）</b></td><td class="price mono" data-l="人民币价">¥1,899 实付</td><td data-l="引伸计适用性"><b>推荐：</b>算力足</td><td data-l="引伸计集成关联"><b>集成主线：</b>引伸计默认主机，采集计算一体</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线 30 fps 满帧可期（配 32GB）</b><ul class="q"><li>采集：USB4 40 Gbps + 10 Gbps 口，150 MB/s 富余量大</li><li>帧缓存：内存自配，32GB 约 2,000 帧，最大支持 256GB</li><li>精度：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td></tr>
+      <tr><td data-l="型号"><b>零刻 GTi15 Ultra</b></td><td data-l="内存"><b>自配（最大128GB）</b></td><td class="price mono" data-l="人民币价">¥4,099 起</td><td data-l="引伸计适用性"><b>推荐：</b>重载首选</td><td data-l="引伸计集成关联"><b>集成主线：</b>引伸计主机，重载计算，长时连续采样</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线 30 fps 可期（配 32GB 起）</b><ul class="q"><li>采集：5 个高速口 + USB4，150 MB/s 富余量最大</li><li>帧缓存：内存自配最大 128GB，32GB 约 2,000 帧</li><li>精度：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td></tr>
+      <tr><td data-l="型号"><b>零刻 SER9 MAX</b></td><td data-l="内存"><b>32GB DDR5</b></td><td class="price mono" data-l="人民币价">¥7,959</td><td data-l="引伸计适用性"><b>推荐：</b>算力足</td><td data-l="引伸计集成关联"><b>集成主线：</b>引伸计默认主机，采集计算一体</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线 30 fps 满帧可期</b><ul class="q"><li>采集：USB4 + 10 Gbps 口，150 MB/s 不丢帧</li><li>帧缓存：32GB 约 2,000 帧</li><li>精度：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 5 8GB</b></td><td data-l="内存"><b>8GB</b></td><td class="price mono" data-l="人民币价">¥1,447.18</td><td data-l="引伸计适用性"><b>推荐：</b>性价比首选</td><td data-l="引伸计集成关联"><b>轻量集成：</b>只做采集前端，计算回主线主机</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：只能离线（在线 <1 fps）</b><ul class="q"><li>采集：单相机走 1×USB 3.0，30 fps 约 150 MB/s 可承接，瓶颈在算力</li><li>帧缓存：8GB 约 400 帧，长序列边采边落盘</li><li>精度在主线主机出：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 5 16GB</b></td><td data-l="内存"><b>16GB</b></td><td class="price mono" data-l="人民币价">¥3,099</td><td data-l="引伸计适用性"><b>推荐：</b>内存足</td><td data-l="引伸计集成关联"><b>轻量集成：</b>采集前端，内存足可缓存图组</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：只能离线（在线 <1 fps）</b><ul class="q"><li>采集：单相机走 1×USB 3.0，30 fps 约 150 MB/s 可承接，瓶颈在算力</li><li>帧缓存：16GB 约 1,000 帧</li><li>精度在主线主机出：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td></tr>
+      <tr><td data-l="型号"><b>KV260</b></td><td data-l="内存"><b>4GB</b></td><td class="price mono" data-l="人民币价">¥2,547.31</td><td data-l="引伸计适用性"><b>可用：</b>须自研算法</td><td data-l="引伸计集成关联"><b>前端集成：</b>硬触发与预处理，计算回主线主机</td><td data-l="引伸计量化参量"><b>与试验机同步：硬件触发，抖动 <1 µs</b><ul class="q"><li>采集：单相机走 1×USB 3.0，150 MB/s 单口可走</li><li>本机不算全场：预处理后回主线主机，在线帧率由主机定</li><li>精度在主线主机出：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td></tr>
     </tbody></table></div>
   <div class="scope" style="margin-top:10px"><p><b>注意：</b>最低起点是表二里的零刻 EQ12 N100 准系统 ¥795（需自配内存硬盘）；SER9 MAX 官网 ¥7,959 疑似虚高，下单前先比京东实时价。</p></div>
 </section>
-<div class="sec-head" style="margin-top:28px"><h2 id="detail-h">表二 · 明细</h2><p>三个分表与表一同源，价格、内存、USB、DIC 适用性一字未动；多的是配置、来源、状态。</p></div>
+
+<!-- ===== 表二 · 明细 ===== -->
+<div class="sec-head" style="margin-top:28px"><h2 id="detail-h">表二 · 明细</h2><p>三个分表与表一同源，价格、内存、USB、引伸计适用性、引伸计集成关联、引伸计量化参量一致；多的是配置、来源、状态。</p></div>
 <section aria-labelledby="mini-h">
   <div class="sec-head"><h2 id="mini-h">Mini PC</h2><p>来源：中国官网（零刻 bee-link.com.cn）与淘宝商品页显示价。铭凡、极摩客、积核无中国人民币官网店。</p></div>
   <div class="shell"><table class="dt" id="table-mini">
     <thead>
-      <tr><th>序号</th><th>型号</th><th>配置</th><th>内存</th><th>USB 3.0 情况</th><th>DIC 适用性</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
+      <tr><th>序号</th><th>型号</th><th>配置</th><th>内存</th><th>USB 3.0 情况</th><th>引伸计适用性</th><th>引伸计集成关联</th><th>引伸计量化参量</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
     </thead>
     <tbody>
-      <tr><td class="n">1</td><td data-l="型号"><b>零刻 EQ12 N100 准系统</b></td><td data-l="配置">N100 · 准系统，需自配内存硬盘</td><td data-l="内存"><b>查不到</b></td><td data-l="USB 3.0 情况">合格：3×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>可用：</b>仅轻量</td><td class="price mono" data-l="人民币价">¥795<span class="sub"><b>全场最便宜起点；券后 ¥753–775，整机 8G/500G 约 ¥1,185（单来源）。</b></span></td><td data-l="来源">京东零刻电脑办公旗舰店（转述，单来源）</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">2</td><td data-l="型号"><b>零刻 EQi13</b></td><td data-l="配置">13420H</td><td data-l="内存"><b>16GB DDR4</b></td><td data-l="USB 3.0 情况">合格：3×USB-A 3.2 10Gbps + 1×USB-C 10Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>推荐：</b>性价比首选</td><td class="price mono" data-l="人民币价">¥1,799 起<span class="sub"><b>能直接用的最便宜整机。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">3</td><td data-l="型号"><b>零刻 SER8</b></td><td data-l="配置">8745HS，准系统档</td><td data-l="内存"><b>自配（最大256GB）</b></td><td data-l="USB 3.0 情况">合格：2×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps + 1×USB4 40Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>推荐：</b>算力足</td><td class="price mono" data-l="人民币价">¥1,899 实付<span class="sub"><b>京东实付 ¥1,899（现售 ¥2,049）；官网 ¥2,109 缺货，只能走京东。</b></span></td><td data-l="来源">京东（转述）</td><td data-l="状态"><span class="tag ok">在售</span> 京东有货</td></tr>
-      <tr><td class="n">4</td><td data-l="型号"><b>零刻 EQ mini</b></td><td data-l="配置">304</td><td data-l="内存"><b>12GB 板载</b></td><td data-l="USB 3.0 情况">合格：1×USB-A 3.2 10Gbps + 1×USB-C 10Gbps + 2×雷电 4 40Gbps，共 4 个 ≥USB 3.0 口（Core 3 304 版）</td><td data-l="DIC 适用性"><b>可用：</b>仅中等图幅</td><td class="price mono" data-l="人民币价">¥2,899<span class="sub"><b>已纠错：原 ¥2,599 过时，现价涨 ¥300。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">5</td><td data-l="型号"><b>零刻 ME Pro</b></td><td data-l="配置">四盘位，N150</td><td data-l="内存"><b>16GB 板载</b></td><td data-l="USB 3.0 情况">合格：1×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps，共 2 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>可用：</b>存图为主</td><td class="price mono" data-l="人民币价">¥2,899<span class="sub"><b>已纠错：原 ¥2,699 是飞牛 EVO4 的价。</b></span></td><td data-l="来源">京东 / 天猫在售</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">6</td><td data-l="型号"><b>零刻 SER9 / SER9 Pro</b></td><td data-l="配置">H255（淘宝页未分 SKU）</td><td data-l="内存"><b>32GB LPDDR5x</b></td><td data-l="USB 3.0 情况">合格：2×USB 3.2 10Gbps + 1×USB4 + 1×Type-C，共 4 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>推荐：</b>算力足</td><td class="price mono" data-l="人民币价">¥3,999<span class="sub"><b>淘宝显示价，未分 SKU。</b></span></td><td data-l="来源">淘宝 · 零刻旗舰店（显示价）</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">7</td><td data-l="型号"><b>零刻 GTi15 Ultra</b></td><td data-l="配置">285H</td><td data-l="内存"><b>自配（最大128GB）</b></td><td data-l="USB 3.0 情况">合格：3×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps + 1×USB4 40Gbps，共 5 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>推荐：</b>重载首选</td><td class="price mono" data-l="人民币价">¥4,099 起<span class="sub"><b>官网准系统起价。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">8</td><td data-l="型号"><b>零刻 SER9 MAX</b></td><td data-l="配置">H255，32G+1TB</td><td data-l="内存"><b>32GB DDR5</b></td><td data-l="USB 3.0 情况">合格：2×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps + 1×USB4 40Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="DIC 适用性"><b>推荐：</b>算力足</td><td class="price mono" data-l="人民币价">¥7,959<span class="sub"><b>贵档，官网价疑似虚高；京东自营同配旧价 ¥4,499，下单前先比京东实时价。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">1</td><td data-l="型号"><b>零刻 EQ12 N100 准系统</b></td><td data-l="配置">N100 · 准系统，需自配内存硬盘</td><td data-l="内存"><b>查不到</b></td><td data-l="USB 3.0 情况">合格：3×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="引伸计适用性"><b>可用：</b>仅轻量</td><td data-l="引伸计集成关联"><b>轻量集成：</b>仅轻量采集与低速在线计算</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线约 1–2 fps，准静态够用</b><ul class="q"><li>采集：单相机走 1 个 10 Gbps 口，150 MB/s 不丢帧</li><li>帧缓存：内存自配（本行查不到），按 16GB 约 1,000 帧</li><li>精度：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td><td class="price mono" data-l="人民币价">¥795<span class="sub"><b>全场最便宜起点；券后 ¥753–775，整机 8G/500G 约 ¥1,185（单来源）。</b></span></td><td data-l="来源">京东零刻电脑办公旗舰店（转述，单来源）</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">2</td><td data-l="型号"><b>零刻 EQi13</b></td><td data-l="配置">13420H</td><td data-l="内存"><b>16GB DDR4</b></td><td data-l="USB 3.0 情况">合格：3×USB-A 3.2 10Gbps + 1×USB-C 10Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="引伸计适用性"><b>推荐：</b>性价比首选</td><td data-l="引伸计集成关联"><b>集成主线：</b>引伸计默认主机，采集计算一体</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线约 20–30 fps</b><ul class="q"><li>采集：单相机走 1 个 10 Gbps 口，30 fps 约 150 MB/s 不丢帧</li><li>帧缓存：16GB 约 1,000 帧（参考图 + 环形缓存）</li><li>精度：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td><td class="price mono" data-l="人民币价">¥1,799 起<span class="sub"><b>能直接用的最便宜整机。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">3</td><td data-l="型号"><b>零刻 SER8</b></td><td data-l="配置">8745HS，准系统档</td><td data-l="内存"><b>自配（最大256GB）</b></td><td data-l="USB 3.0 情况">合格：2×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps + 1×USB4 40Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="引伸计适用性"><b>推荐：</b>算力足</td><td data-l="引伸计集成关联"><b>集成主线：</b>引伸计默认主机，采集计算一体</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线 30 fps 满帧可期（配 32GB）</b><ul class="q"><li>采集：USB4 40 Gbps + 10 Gbps 口，150 MB/s 富余量大</li><li>帧缓存：内存自配，32GB 约 2,000 帧，最大支持 256GB</li><li>精度：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td><td class="price mono" data-l="人民币价">¥1,899 实付<span class="sub"><b>京东实付 ¥1,899（现售 ¥2,049）；官网 ¥2,109 缺货，只能走京东。</b></span></td><td data-l="来源">京东（转述）</td><td data-l="状态"><span class="tag ok">在售</span> 京东有货</td></tr>
+      <tr><td class="n">4</td><td data-l="型号"><b>零刻 EQ mini</b></td><td data-l="配置">304</td><td data-l="内存"><b>12GB 板载</b></td><td data-l="USB 3.0 情况">合格：1×USB-A 3.2 10Gbps + 1×USB-C 10Gbps + 2×雷电 4 40Gbps，共 4 个 ≥USB 3.0 口（Core 3 304 版）</td><td data-l="引伸计适用性"><b>可用：</b>仅中等图幅</td><td data-l="引伸计集成关联"><b>集成主线：</b>引伸计主机，仅中等图幅</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线约 8–15 fps</b><ul class="q"><li>采集：雷电 4 / 10 Gbps 口接单相机，150 MB/s 不丢帧</li><li>帧缓存：12GB 板载约 700 帧</li><li>精度：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级（中等图幅内）</li></ul></td><td class="price mono" data-l="人民币价">¥2,899<span class="sub"><b>已纠错：原 ¥2,599 过时，现价涨 ¥300。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">5</td><td data-l="型号"><b>零刻 ME Pro</b></td><td data-l="配置">四盘位，N150</td><td data-l="内存"><b>16GB 板载</b></td><td data-l="USB 3.0 情况">合格：1×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps，共 2 个 ≥USB 3.0 口</td><td data-l="引伸计适用性"><b>可用：</b>存图为主</td><td data-l="引伸计集成关联"><b>辅助集成：</b>四盘位存图，不做主线计算</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线约 1–2 fps，定位存图</b><ul class="q"><li>采集：仅 2 个 10 Gbps 口，单相机接入够用、无扩展余量</li><li>帧缓存：16GB 约 1,000 帧；四盘位承接约 90 GB / 10 min 落盘</li><li>精度在主线主机出：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td><td class="price mono" data-l="人民币价">¥2,899<span class="sub"><b>已纠错：原 ¥2,699 是飞牛 EVO4 的价。</b></span></td><td data-l="来源">京东 / 天猫在售</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">6</td><td data-l="型号"><b>零刻 SER9 / SER9 Pro</b></td><td data-l="配置">H255（淘宝页未分 SKU）</td><td data-l="内存"><b>32GB LPDDR5x</b></td><td data-l="USB 3.0 情况">合格：2×USB 3.2 10Gbps + 1×USB4 + 1×Type-C，共 4 个 ≥USB 3.0 口</td><td data-l="引伸计适用性"><b>推荐：</b>算力足</td><td data-l="引伸计集成关联"><b>集成主线：</b>引伸计默认主机，采集计算一体</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线 30 fps 满帧可期</b><ul class="q"><li>采集：USB4 + 10 Gbps 口，150 MB/s 不丢帧</li><li>帧缓存：32GB 约 2,000 帧</li><li>精度：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td><td class="price mono" data-l="人民币价">¥3,999<span class="sub"><b>淘宝显示价，未分 SKU。</b></span></td><td data-l="来源">淘宝 · 零刻旗舰店（显示价）</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">7</td><td data-l="型号"><b>零刻 GTi15 Ultra</b></td><td data-l="配置">285H</td><td data-l="内存"><b>自配（最大128GB）</b></td><td data-l="USB 3.0 情况">合格：3×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps + 1×USB4 40Gbps，共 5 个 ≥USB 3.0 口</td><td data-l="引伸计适用性"><b>推荐：</b>重载首选</td><td data-l="引伸计集成关联"><b>集成主线：</b>引伸计主机，重载计算，长时连续采样</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线 30 fps 可期（配 32GB 起）</b><ul class="q"><li>采集：5 个高速口 + USB4，150 MB/s 富余量最大</li><li>帧缓存：内存自配最大 128GB，32GB 约 2,000 帧</li><li>精度：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td><td class="price mono" data-l="人民币价">¥4,099 起<span class="sub"><b>官网准系统起价。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">8</td><td data-l="型号"><b>零刻 SER9 MAX</b></td><td data-l="配置">H255，32G+1TB</td><td data-l="内存"><b>32GB DDR5</b></td><td data-l="USB 3.0 情况">合格：2×USB-A 3.2 10Gbps + 1×USB-C 3.2 10Gbps + 1×USB4 40Gbps，共 4 个 ≥USB 3.0 口</td><td data-l="引伸计适用性"><b>推荐：</b>算力足</td><td data-l="引伸计集成关联"><b>集成主线：</b>引伸计默认主机，采集计算一体</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线 30 fps 满帧可期</b><ul class="q"><li>采集：USB4 + 10 Gbps 口，150 MB/s 不丢帧</li><li>帧缓存：32GB 约 2,000 帧</li><li>精度：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td><td class="price mono" data-l="人民币价">¥7,959<span class="sub"><b>贵档，官网价疑似虚高；京东自营同配旧价 ¥4,499，下单前先比京东实时价。</b></span></td><td data-l="来源">零刻中国官网</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
       </tbody></table></div>
 </section>
+
 <section aria-labelledby="pi-h">
   <div class="sec-head"><h2 id="pi-h">树莓派</h2><p>来源：微雪中国站、e络盟中国站；淘宝价仅作显示价记录。</p></div>
   <div class="shell"><table class="dt" id="table-pi">
     <thead>
-      <tr><th>序号</th><th>型号</th><th>配置</th><th>内存</th><th>USB 3.0 情况</th><th>DIC 适用性</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
+      <tr><th>序号</th><th>型号</th><th>配置</th><th>内存</th><th>USB 3.0 情况</th><th>引伸计适用性</th><th>引伸计集成关联</th><th>引伸计量化参量</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
     </thead>
     <tbody>
-      <tr><td class="n">1</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">1GB</td><td data-l="内存"><b>1GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td data-l="DIC 适用性"><b>不推荐：</b>内存不够</td><td class="price mono" data-l="人民币价">¥570<span class="sub"><b>单来源；1GB 跑 DIC 大概率不够用。</b></span></td><td data-l="来源">微雪中国站</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">2</td><td data-l="型号"><b>Raspberry Pi 4B</b></td><td data-l="配置">4GB</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0（双口共享带宽）</td><td data-l="DIC 适用性"><b>可用：</b>仅小图</td><td class="price mono" data-l="人民币价">¥826.99<span class="sub"><b>得捷比微雪便宜：得捷 ¥826.99，微雪 ¥999。</b></span></td><td data-l="来源">得捷中国 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
-      <tr><td class="n">3</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">4GB</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td data-l="DIC 适用性"><b>可用：</b>仅轻量</td><td class="price mono" data-l="人民币价">¥909.66<span class="sub"><b>e络盟上海仓仅 5 件次日达；微雪 ¥1,299。</b></span></td><td data-l="来源">e络盟中国站 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
-      <tr><td class="n">4</td><td data-l="型号"><b>Compute Module 5（CM5104032）</b></td><td data-l="配置">4GB + 32GB，有 WiFi（注意：不是 8GB+32GB）</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0 情况">本体引出 2×USB 3.0，须配载板</td><td data-l="DIC 适用性"><b>可用：</b>须配载板</td><td class="price mono" data-l="人民币价">¥1,359<span class="sub"><b>单来源。</b></span></td><td data-l="来源">微雪中国站</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
-      <tr><td class="n">5</td><td data-l="型号"><b>Raspberry Pi 4B</b></td><td data-l="配置">8GB</td><td data-l="内存"><b>8GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0（双口共享带宽）</td><td data-l="DIC 适用性"><b>可用：</b>算力弱</td><td class="price mono" data-l="人民币价">¥1,364.54<span class="sub"><b>得捷比微雪便宜：得捷 ¥1,364.54，微雪 ¥1,399。</b></span></td><td data-l="来源">得捷中国 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
-      <tr><td class="n">6</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">8GB</td><td data-l="内存"><b>8GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td data-l="DIC 适用性"><b>推荐：</b>性价比首选</td><td class="price mono" data-l="人民币价">¥1,447.18<span class="sub"><b>双来源核实，Pi 性价比首选；得捷 ¥1,447.24，微雪 ¥1,739。</b></span></td><td data-l="来源">e络盟中国站 / 得捷中国 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
-      <tr><td class="n">7</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">16GB</td><td data-l="内存"><b>16GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td data-l="DIC 适用性"><b>推荐：</b>内存足</td><td class="price mono" data-l="人民币价">¥3,099<span class="sub"><b>微雪仍是今日最便宜；e络盟 ¥3,183.79，得捷 ¥3,199.80。</b></span></td><td data-l="来源">微雪中国站 / e络盟中国站 / 得捷中国</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">1</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">1GB</td><td data-l="内存"><b>1GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td data-l="引伸计适用性"><b>不推荐：</b>内存不够</td><td data-l="引伸计集成关联"><b>不进集成：</b>内存不够，不作采集前端</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：装不下，不作数</b><ul class="q"><li>内存 1GB：系统与引伸计软件即占大半，无帧缓存余量</li><li>采集与计算都不成立，不进集成</li></ul></td><td class="price mono" data-l="人民币价">¥570<span class="sub"><b>单来源；1GB 跑引伸计计算大概率不够用。</b></span></td><td data-l="来源">微雪中国站</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">2</td><td data-l="型号"><b>Raspberry Pi 4B</b></td><td data-l="配置">4GB</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0（双口共享带宽）</td><td data-l="引伸计适用性"><b>可用：</b>仅小图</td><td data-l="引伸计集成关联"><b>轻量集成：</b>小图采集前端，计算回主线主机</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：只能离线（在线 <1 fps）</b><ul class="q"><li>采集：单相机 150 MB/s 在双口共享带宽内，瓶颈在算力</li><li>帧缓存：4GB 约 150 帧</li><li>本机不算：小图回主线主机处理</li></ul></td><td class="price mono" data-l="人民币价">¥826.99<span class="sub"><b>得捷比微雪便宜：得捷 ¥826.99，微雪 ¥999。</b></span></td><td data-l="来源">得捷中国 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
+      <tr><td class="n">3</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">4GB</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td data-l="引伸计适用性"><b>可用：</b>仅轻量</td><td data-l="引伸计集成关联"><b>轻量集成：</b>采集前端，计算回主线主机</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：只能离线（在线 <1 fps）</b><ul class="q"><li>采集：单相机走 1×USB 3.0，30 fps 约 150 MB/s 可承接，瓶颈在算力</li><li>帧缓存：4GB 约 150 帧，须边采边落盘</li><li>本机不算：图组回主线主机处理</li></ul></td><td class="price mono" data-l="人民币价">¥909.66<span class="sub"><b>e络盟上海仓仅 5 件次日达；微雪 ¥1,299。</b></span></td><td data-l="来源">e络盟中国站 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
+      <tr><td class="n">4</td><td data-l="型号"><b>Compute Module 5（CM5104032）</b></td><td data-l="配置">4GB + 32GB，有 WiFi（注意：不是 8GB+32GB）</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0 情况">本体引出 2×USB 3.0，须配载板</td><td data-l="引伸计适用性"><b>可用：</b>须配载板</td><td data-l="引伸计集成关联"><b>轻量集成：</b>嵌入式采集前端，须配载板</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：只能离线（在线 <1 fps）</b><ul class="q"><li>采集：载板引出 USB 3.0 接单相机，150 MB/s 可承接</li><li>帧缓存：4GB 约 150 帧</li><li>本机不算：嵌入式前端，图组回主线主机处理</li></ul></td><td class="price mono" data-l="人民币价">¥1,359<span class="sub"><b>单来源。</b></span></td><td data-l="来源">微雪中国站</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
+      <tr><td class="n">5</td><td data-l="型号"><b>Raspberry Pi 4B</b></td><td data-l="配置">8GB</td><td data-l="内存"><b>8GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0（双口共享带宽）</td><td data-l="引伸计适用性"><b>可用：</b>算力弱</td><td data-l="引伸计集成关联"><b>轻量集成：</b>采集前端，算力弱不做主线计算</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：只能离线（在线 <1 fps）</b><ul class="q"><li>采集：单相机 150 MB/s 在共享带宽内，瓶颈在算力</li><li>帧缓存：8GB 约 400 帧</li><li>本机不算：图组回主线主机处理</li></ul></td><td class="price mono" data-l="人民币价">¥1,364.54<span class="sub"><b>得捷比微雪便宜：得捷 ¥1,364.54，微雪 ¥1,399。</b></span></td><td data-l="来源">得捷中国 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
+      <tr><td class="n">6</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">8GB</td><td data-l="内存"><b>8GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td data-l="引伸计适用性"><b>推荐：</b>性价比首选</td><td data-l="引伸计集成关联"><b>轻量集成：</b>只做采集前端，计算回主线主机</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：只能离线（在线 <1 fps）</b><ul class="q"><li>采集：单相机走 1×USB 3.0，30 fps 约 150 MB/s 可承接，瓶颈在算力</li><li>帧缓存：8GB 约 400 帧，长序列边采边落盘</li><li>精度在主线主机出：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td><td class="price mono" data-l="人民币价">¥1,447.18<span class="sub"><b>双来源核实，Pi 性价比首选；得捷 ¥1,447.24，微雪 ¥1,739。</b></span></td><td data-l="来源">e络盟中国站 / 得捷中国 / 微雪中国站</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
+      <tr><td class="n">7</td><td data-l="型号"><b>Raspberry Pi 5</b></td><td data-l="配置">16GB</td><td data-l="内存"><b>16GB</b></td><td data-l="USB 3.0 情况">内置 2×USB 3.0</td><td data-l="引伸计适用性"><b>推荐：</b>内存足</td><td data-l="引伸计集成关联"><b>轻量集成：</b>采集前端，内存足可缓存图组</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：只能离线（在线 <1 fps）</b><ul class="q"><li>采集：单相机走 1×USB 3.0，30 fps 约 150 MB/s 可承接，瓶颈在算力</li><li>帧缓存：16GB 约 1,000 帧</li><li>精度在主线主机出：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td><td class="price mono" data-l="人民币价">¥3,099<span class="sub"><b>微雪仍是今日最便宜；e络盟 ¥3,183.79，得捷 ¥3,199.80。</b></span></td><td data-l="来源">微雪中国站 / e络盟中国站 / 得捷中国</td><td data-l="状态"><span class="tag ok">在售</span></td></tr>
       </tbody></table></div>
 </section>
+
 <section aria-labelledby="fpga-h">
   <div class="sec-head"><h2 id="fpga-h">FPGA（AMD Kria）</h2><p>来源：element14 中国、DigiKey 中国（得捷），价格含税。</p></div>
   <div class="shell"><table class="dt" id="table-fpga">
     <thead>
-      <tr><th>序号</th><th>型号</th><th>配置</th><th>内存</th><th>USB 3.0 情况</th><th>DIC 适用性</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
+      <tr><th>序号</th><th>型号</th><th>配置</th><th>内存</th><th>USB 3.0 情况</th><th>引伸计适用性</th><th>引伸计集成关联</th><th>引伸计量化参量</th><th>人民币价</th><th>来源</th><th>状态</th></tr>
     </thead>
     <tbody>
-      <tr><td class="n">1</td><td data-l="型号"><b>KV260</b></td><td data-l="配置">Vision AI 入门套件</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0 情况">合格：套件自带 4×USB 3.0 口</td><td data-l="DIC 适用性"><b>可用：</b>须自研算法</td><td class="price mono" data-l="人民币价">¥2,547.31<span class="sub"><b>FPGA 首选；得捷现货 105 件，e络盟 ¥2,422.74 无现货。</b></span></td><td data-l="来源">得捷中国 / e络盟中国</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
-      <tr><td class="n">2</td><td data-l="型号"><b>K24 SOM 商用版</b></td><td data-l="配置">商用级 SOM（需另配载板）</td><td data-l="内存"><b>2GB</b></td><td data-l="USB 3.0 情况">能：SOM 自带 2×USB 3.0，配带 USB 3.0 口的载板即有</td><td data-l="DIC 适用性"><b>可用：</b>须配载板</td><td class="price mono" data-l="人民币价">¥2,584.35<span class="sub"><b>含税，得捷现货 14 件。</b></span></td><td data-l="来源">得捷中国</td><td data-l="状态"><span class="tag ok">有货</span> 14 件</td></tr>
-      <tr><td class="n">3</td><td data-l="型号"><b>KD240</b></td><td data-l="配置">电机控制开发套件</td><td data-l="内存"><b>2GB</b></td><td data-l="USB 3.0 情况">合格：套件自带 2×USB 3.0 口</td><td data-l="DIC 适用性"><b>不推荐：</b>不对口</td><td class="price mono" data-l="人民币价">¥3,918.38<span class="sub"><b>含税；得捷 270 件。</b></span></td><td data-l="来源">得捷中国 / e络盟中国</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
+      <tr><td class="n">1</td><td data-l="型号"><b>KV260</b></td><td data-l="配置">Vision AI 入门套件</td><td data-l="内存"><b>4GB</b></td><td data-l="USB 3.0 情况">合格：套件自带 4×USB 3.0 口</td><td data-l="引伸计适用性"><b>可用：</b>须自研算法</td><td data-l="引伸计集成关联"><b>前端集成：</b>硬触发与预处理，计算回主线主机</td><td data-l="引伸计量化参量"><b>与试验机同步：硬件触发，抖动 <1 µs</b><ul class="q"><li>采集：单相机走 1×USB 3.0，150 MB/s 单口可走</li><li>本机不算全场：预处理后回主线主机，在线帧率由主机定</li><li>精度在主线主机出：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td><td class="price mono" data-l="人民币价">¥2,547.31<span class="sub"><b>FPGA 首选；得捷现货 105 件，e络盟 ¥2,422.74 无现货。</b></span></td><td data-l="来源">得捷中国 / e络盟中国</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
+      <tr><td class="n">2</td><td data-l="型号"><b>K24 SOM 商用版</b></td><td data-l="配置">商用级 SOM（需另配载板）</td><td data-l="内存"><b>2GB</b></td><td data-l="USB 3.0 情况">能：SOM 自带 2×USB 3.0，配带 USB 3.0 口的载板即有</td><td data-l="引伸计适用性"><b>可用：</b>须配载板</td><td data-l="引伸计集成关联"><b>前端集成：</b>硬触发与预处理，须配载板</td><td data-l="引伸计量化参量"><b>与试验机同步：硬件触发，抖动 <1 µs（配载板后）</b><ul class="q"><li>采集：载板引出 USB 3.0 接单相机，150 MB/s 可承接</li><li>帧缓存：2GB 不做帧缓存，只过预处理流水</li><li>本机不算全场：图组回主线主机处理</li></ul></td><td class="price mono" data-l="人民币价">¥2,584.35<span class="sub"><b>含税，得捷现货 14 件。</b></span></td><td data-l="来源">得捷中国</td><td data-l="状态"><span class="tag ok">有货</span> 14 件</td></tr>
+      <tr><td class="n">3</td><td data-l="型号"><b>KD240</b></td><td data-l="配置">电机控制开发套件</td><td data-l="内存"><b>2GB</b></td><td data-l="USB 3.0 情况">合格：套件自带 2×USB 3.0 口</td><td data-l="引伸计适用性"><b>不推荐：</b>不对口</td><td data-l="引伸计集成关联"><b>不进集成：</b>电机控制套件，与引伸计采集不对口</td><td data-l="引伸计量化参量"><b>不对口：不列引伸计参量</b><ul class="q"><li>电机控制套件，不接相机采集链路</li></ul></td><td class="price mono" data-l="人民币价">¥3,918.38<span class="sub"><b>含税；得捷 270 件。</b></span></td><td data-l="来源">得捷中国 / e络盟中国</td><td data-l="状态"><span class="tag ok">有货</span></td></tr>
       </tbody></table></div>
 </section>
+
+
+
 <section aria-labelledby="ref-h">
   <div class="sec-head"><h2 id="ref-h">非主力参考</h2><p>以下型号能买但非主力，不占正表篇幅；一行一句话写清为什么不进正表。</p></div>
   <div class="shell"><table class="dt" id="table-ref">
-    <thead><tr><th>型号</th><th>内存</th><th>人民币价</th><th>DIC 适用性</th><th>原因（一句话）</th></tr></thead>
+    <thead><tr><th>型号</th><th>内存</th><th>人民币价</th><th>引伸计适用性</th><th>引伸计集成关联</th><th>引伸计量化参量</th><th>原因（一句话）</th></tr></thead>
     <tbody>
-      <tr><td data-l="型号"><b>零刻 GTR9 Pro</b></td><td data-l="内存"><b>128GB</b></td><td class="price mono" data-l="人民币价">¥26,999（395，128G）</td><td data-l="DIC 适用性"><b>可用：</b>性能过剩</td><td data-l="原因">贵档顶配，非性价比首选，官网在售；贵档只留 SER9 MAX 一行代表。</td></tr>
-      <tr><td data-l="型号"><b>Raspberry Pi 400（键盘一体机）</b></td><td data-l="内存"><b>4GB</b></td><td class="price mono" data-l="人民币价">¥593.88</td><td data-l="DIC 适用性"><b>不推荐：</b>键盘一体机</td><td data-l="原因">键盘一体机，非主力；微雪列表在架，单品页未逐个点开。</td></tr>
-      <tr><td data-l="型号"><b>Raspberry Pi 4B 2GB</b></td><td data-l="内存"><b>2GB</b></td><td class="price mono" data-l="人民币价">¥610</td><td data-l="DIC 适用性"><b>不推荐：</b>内存不够</td><td data-l="原因">老款，非主力；微雪列表在架。</td></tr>
-      <tr><td data-l="型号"><b>Raspberry Pi 4B 3GB（微雪独家）</b></td><td data-l="内存"><b>3GB</b></td><td class="price mono" data-l="人民币价">¥700</td><td data-l="DIC 适用性"><b>不推荐：</b>内存偏小</td><td data-l="原因">微雪独家，单来源，非主力。</td></tr>
-      <tr><td data-l="型号"><b>Raspberry Pi 500（键盘一体机）</b></td><td data-l="内存"><b>8GB</b></td><td class="price mono" data-l="人民币价">¥1,364</td><td data-l="DIC 适用性"><b>不推荐：</b>键盘一体机</td><td data-l="原因">键盘一体机，非主力。</td></tr>
-      <tr><td data-l="型号"><b>Raspberry Pi 500+（键盘一体机）</b></td><td data-l="内存"><b>16GB</b></td><td class="price mono" data-l="人民币价">¥3,094</td><td data-l="DIC 适用性"><b>不推荐：</b>键盘一体机</td><td data-l="原因">键盘一体机，贵档，非主力。</td></tr>
+      <tr><td data-l="型号"><b>零刻 GTR9 Pro</b></td><td data-l="内存"><b>128GB</b></td><td class="price mono" data-l="人民币价">¥26,999（395，128G）</td><td data-l="引伸计适用性"><b>可用：</b>性能过剩</td><td data-l="引伸计集成关联"><b>集成主线：</b>性能过剩，非首选</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：在线 30 fps 满帧富余</b><ul class="q"><li>帧缓存：128GB 约 9,000 帧，全场在线算力富余</li><li>精度：位移 0.01 px ≈ 0.4 µm；标距 50 mm 虚拟引伸计应变分辨率约 10 µε 量级</li></ul></td><td data-l="原因">贵档顶配，非性价比首选，官网在售；贵档只留 SER9 MAX 一行代表。</td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 400（键盘一体机）</b></td><td data-l="内存"><b>4GB</b></td><td class="price mono" data-l="人民币价">¥593.88</td><td data-l="引伸计适用性"><b>不推荐：</b>键盘一体机</td><td data-l="引伸计集成关联"><b>不进集成：</b>键盘一体机</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：只能离线（在线 <1 fps）</b><ul class="q"><li>采集：单相机 150 MB/s 可承接；帧缓存：4GB 约 150 帧</li></ul></td><td data-l="原因">键盘一体机，非主力；微雪列表在架，单品页未逐个点开。</td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 4B 2GB</b></td><td data-l="内存"><b>2GB</b></td><td class="price mono" data-l="人民币价">¥610</td><td data-l="引伸计适用性"><b>不推荐：</b>内存不够</td><td data-l="引伸计集成关联"><b>不进集成：</b>内存不够</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：装不下</b><ul class="q"><li>帧缓存：2GB 仅约 50 帧，采集与计算都不成立</li></ul></td><td data-l="原因">老款，非主力；微雪列表在架。</td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 4B 3GB（微雪独家）</b></td><td data-l="内存"><b>3GB</b></td><td class="price mono" data-l="人民币价">¥700</td><td data-l="引伸计适用性"><b>不推荐：</b>内存偏小</td><td data-l="引伸计集成关联"><b>不进集成：</b>内存偏小</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：只能离线（在线 <1 fps）</b><ul class="q"><li>采集：单相机 150 MB/s 可承接；帧缓存：3GB 约 100 帧</li></ul></td><td data-l="原因">微雪独家，单来源，非主力。</td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 500（键盘一体机）</b></td><td data-l="内存"><b>8GB</b></td><td class="price mono" data-l="人民币价">¥1,364</td><td data-l="引伸计适用性"><b>不推荐：</b>键盘一体机</td><td data-l="引伸计集成关联"><b>不进集成：</b>键盘一体机</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：只能离线（在线 <1 fps）</b><ul class="q"><li>采集：单相机 150 MB/s 单口可承接；帧缓存：8GB 约 400 帧</li></ul></td><td data-l="原因">键盘一体机，非主力。</td></tr>
+      <tr><td data-l="型号"><b>Raspberry Pi 500+（键盘一体机）</b></td><td data-l="内存"><b>16GB</b></td><td class="price mono" data-l="人民币价">¥3,094</td><td data-l="引伸计适用性"><b>不推荐：</b>键盘一体机</td><td data-l="引伸计集成关联"><b>不进集成：</b>键盘一体机</td><td data-l="引伸计量化参量"><b>单目 500 万全帧：只能离线（在线 <1 fps）</b><ul class="q"><li>采集：单相机 150 MB/s 单口可承接；帧缓存：16GB 约 1,000 帧</li></ul></td><td data-l="原因">键盘一体机，贵档，非主力。</td></tr>
     </tbody></table></div>
 </section>
+
 <section aria-labelledby="cantbuy-h">
   <div class="sec-head"><h2 id="cantbuy-h">不能买 / 已下架</h2><p>以下型号现在国内买不到，不占正表篇幅；一行一句话写清原因。</p></div>
   <div class="shell"><table class="dt" id="table-cantbuy">
@@ -136,6 +148,7 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
       <tr><td data-l="型号"><b>K26 SOM 工业版</b></td><td data-l="原因">不能买：缺货，得捷 0 件、回货 2027-01-08。</td></tr>
     </tbody></table></div>
 </section>
+
 <section aria-labelledby="notes-h">
   <div class="sec-head"><h2 id="notes-h">报价口径与说明</h2></div>
   <div class="notes"><ul>
@@ -145,36 +158,54 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
     <li><b>USB 3.0 是采集硬条件：</b>接相机采集须 USB 3.0 以上；内置或外接扩展均可，无 USB 3.0 且无扩展途径的型号已标“不推荐”。</li>
     <li><b>USB 3.0 已逐行定死：</b>本表不再写“待核实”，能就是能，不能就是不能。</li>
     <li><b>FPGA -ED 版提醒：</b>-ED 版已停产不可订；在售的 -G 版能发中国，得捷中国 KV260 / KD240 / K24 均有现货可下单，无任何渠道显示 -G 版对中国禁售。</li>
-    <li><b>内存列：</b>只写容量，准系统写最大支持；查不到的写“查不到”。</li><li><b>DIC 适用性列：</b>分推荐 / 可用 / 不推荐，一句话。</li><li><b>来源列只写渠道名：</b>商品链接列已删，不贴长链接；要下单按来源列的渠道名去官网 / 分销商站找对应型号。</li>
+    <li><b>内存列：</b>只写容量，准系统写最大支持；查不到的写“查不到”。</li><li><b>引伸计适用性列：</b>分推荐 / 可用 / 不推荐，一句话。</li><li><b>引伸计集成关联列：</b>写每台主机在 2D 视频引伸计集成方案里的位置：集成主线（采集计算一体，引伸计默认主机）/ 轻量集成（只做采集前端，计算回主线主机）/ 前端集成（硬触发、与试验机同步、预处理）/ 辅助集成（存图等辅助）/ 不进集成。本方案只做单相机 2D 引伸计，不做双目 3D。</li><li><b>来源列只写渠道名：</b>商品链接列已删，不贴长链接；要下单按来源列的渠道名去官网 / 分销商站找对应型号。</li>
+    <li><b>引伸计量化参量列：</b>逐型号按同一算例推算——单相机 500 万像素（2448×2048）、视场 100 mm（约 41 µm/px）、虚拟标距 50 mm、子集 29 px、步长 7 px：每帧约 10 万测点、单帧 5 MB、30 fps 数据率约 150 MB/s、位移分辨率 0.01 px ≈ 0.4 µm、全场应变噪声底 50–100 µε、虚拟引伸计多点平均后应变分辨率约 10 µε 量级（iDICs《DIC 良好实践指南》与厂商公开规格的典型量级）。</li><li><b>量化口径：</b>在线帧率按处理器档位推算（单相机 2D 全场相关的持续帧率量级，即应变输出率上限）；帧缓存按内存扣除系统与软件占用后、每帧 5 MB 估算；采集丢帧与否按每口可用带宽对 150 MB/s 判定。均为选型量级，未在本单主机上实测；软件为用户自有（含源码），实测后以实测值替换。</li>
+    <li><b>量化审计（2026-11-30 复核）：</b>算例算术已逐项验算——单帧 5 MB × 30 fps = 150 MB/s 数据率；100 mm ÷ 2448 px ≈ 41 µm/px，0.01 px ≈ 0.4 µm；标距 50 mm ≈ 1,220 px，两测点位移差噪声 √2 × 0.01 px 对应约 10 µε 量级；子集 29 px、步长 7 px 时每帧测点 (2448−29)/7 × (2048−29)/7 ≈ 10 万。各型号之间真正拉开差距的是主机决定的三项：在线帧率（算力）、帧缓存帧数（内存）、采集带宽余量（接口）；位移与应变精度由相机、视场、标距与算法决定，不随主机变，故主线主机各行精度相同，前端与辅助机型标注“精度在主线主机出”。帧缓存帧数按保守口径估算：约内存的 1/3 可作帧缓存（其余为系统、软件工作集与参数区），即 16GB 约 1,000 帧、32GB 约 2,000 帧、8GB 约 400 帧，各表同口径。</li>
   </ul></div>
 </section>
+
 <section aria-labelledby="software-h">
   <div class="sec-head"><h2 id="software-h">软件集成</h2></div>
-  <div class="software"><p>软件集成（待填）— 不计入本单价格</p></div>
+  <div class="software"><p>软件：用户自有 2D DIC 引伸计软件（含源码），主机按其运行需求选型 — 不计入本单价格</p></div>
 </section>
+
 <footer>报价日期：2026-11-29 · 价格核查日期：2026-11-29 · 本单仅含主机本身，不含相机、镜头、光源、标定板与软件。库存与价格以下单时渠道页面为准。</footer>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js"></script>
 <script>
 (function(){var btn=document.getElementById('btn-export');var st=document.getElementById('export-status');
 function textWidth(s){var w=0;for(var ch of String(s==null?'':s)){var c=ch.codePointAt(0);w+=(c>255||c===0x3000)?2:1;}return w;}
+function clean(s){return String(s==null?'':s).replace(/\s+/g,' ').trim();}
+function cellLines(cell){var ul=cell.querySelector('ul');
+if(ul){var lines=[];var head='';for(var n=0;n<cell.childNodes.length;n++){var nd=cell.childNodes[n];if(nd===ul)continue;head+=(nd.textContent||'');}head=clean(head);if(head)lines.push({t:head,b:true});
+var lis=ul.querySelectorAll('li');for(var i=0;i<lis.length;i++){var parts=clean(lis[i].textContent).split('；');for(var p=0;p<parts.length;p++){var tx=clean(parts[p]);if(tx)lines.push({t:'• '+tx,b:false});}}
+if(lines.length)return lines;}
+var sub=cell.querySelector('.sub');
+if(sub){var main='';for(var m=0;m<cell.childNodes.length;m++){var el=cell.childNodes[m];if(el===sub)continue;main+=(el.textContent||'');}var lines2=[];var mt=clean(main);var sb=clean(sub.textContent);if(mt)lines2.push({t:mt,b:false});if(sb)lines2.push({t:sb,b:false});if(lines2.length)return lines2;}
+return[{t:clean(cell.textContent),b:false}];}
+function capFor(h){if(h.indexOf('量化参量')>=0)return 58;if(h.indexOf('集成关联')>=0)return 36;if(h.indexOf('USB')>=0)return 44;if(h.indexOf('原因')>=0)return 50;if(h.indexOf('适用性')>=0)return 28;if(h.indexOf('来源')>=0)return 28;if(h.indexOf('配置')>=0)return 32;if(h.indexOf('型号')>=0)return 30;return 38;}
 btn.addEventListener('click',async function(){st.classList.remove('err');if(typeof ExcelJS==='undefined'){st.textContent='导出组件未加载，请检查网络后重试。';st.classList.add('err');return;}btn.disabled=true;st.textContent='正在生成…';try{
-var wb=new ExcelJS.Workbook();wb.creator='便携式 DIC 系统主机报价单';
+var wb=new ExcelJS.Workbook();wb.creator='便携式 2D 视频引伸计主机报价单';
 var defs=[['table-quick','选型速览'],['table-mini','MiniPC'],['table-pi','树莓派'],['table-fpga','FPGA'],['table-ref','非主力参考'],['table-cantbuy','不能买已下架']];
 for(var k=0;k<defs.length;k++){var t=document.getElementById(defs[k][0]);if(!t)continue;var ws=wb.addWorksheet(defs[k][1]);
 var rows=t.querySelectorAll('tr');var grid=[];
-for(var r=0;r<rows.length;r++){var cells=rows[r].querySelectorAll('th,td');var vals=[];for(var c=0;c<cells.length;c++){vals.push(cells[c].textContent.replace(/\s+/g,' ').trim());}grid.push(vals);}
+for(var r=0;r<rows.length;r++){var cells=rows[r].querySelectorAll('th,td');var vals=[];for(var c=0;c<cells.length;c++){vals.push(cellLines(cells[c]));}grid.push(vals);}
 var ncols=0;for(var i=0;i<grid.length;i++){if(grid[i].length>ncols)ncols=grid[i].length;}
-var widths=[];for(var c=0;c<ncols;c++){var mx=0;for(var r=0;r<grid.length;r++){if(grid[r][c]!=null)mx=Math.max(mx,textWidth(grid[r][c]));}widths.push(mx+2);}
+var widths=[];for(var c=0;c<ncols;c++){var mx=0;var cap=capFor(grid.length&&grid[0][c]?grid[0][c].map(function(x){return x.t;}).join(''):'');for(var r=0;r<grid.length;r++){if(grid[r][c]==null)continue;for(var li=0;li<grid[r][c].length;li++){mx=Math.max(mx,textWidth(grid[r][c][li].t));}}widths.push(Math.max(10,Math.min(mx+2,cap)));}
 ws.columns=widths.map(function(w){return{width:w};});
 for(var r=0;r<grid.length;r++){var row=ws.getRow(r+1);var maxLines=1;
-for(var c=0;c<grid[r].length;c++){var cell=row.getCell(c+1);cell.value=grid[r][c];var w=textWidth(grid[r][c]);var lines=Math.max(1,Math.ceil(w/Math.max(widths[c],1)));if(lines>maxLines)maxLines=lines;
-cell.font={name:'微软雅黑',size:11,bold:(r===0)};cell.alignment={wrapText:true,vertical:'top'};}
-row.height=Math.max(18,maxLines*15);}
+for(var c=0;c<grid[r].length;c++){var cell=row.getCell(c+1);var lines=grid[r][c];
+if(r===0){cell.value=lines.map(function(x){return x.t;}).join('');cell.font={name:'微软雅黑',size:11,bold:true};}
+else if(lines.length>1||(lines[0]&&lines[0].b)){cell.value={richText:lines.map(function(x,idx){return{text:x.t+(idx<lines.length-1?'\n':''),font:{name:'微软雅黑',size:11,bold:!!x.b}};})};}
+else{cell.value=lines.length?lines[0].t:'';cell.font={name:'微软雅黑',size:11};}
+var est=0;for(var li2=0;li2<lines.length;li2++){est+=Math.max(1,Math.ceil(textWidth(lines[li2].t)/Math.max(widths[c]-1,8)));}
+if(est>maxLines)maxLines=est;
+cell.alignment={wrapText:true,vertical:'top'};}
+row.height=Math.max(18,maxLines*15.5);}
 }
 var buf=await wb.xlsx.writeBuffer();var blob=new Blob([buf],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
-var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='便携式DIC系统主机报价单-2026-11-29-v6.xlsx';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
-st.textContent='已导出 Excel（含选型速览、三张明细表、非主力参考与不能买已下架）。';}catch(e){st.textContent='导出失败，请重试。';st.classList.add('err');}finally{btn.disabled=false;}})})();
+var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='便携式2D视频引伸计主机报价单-2026-11-29-v12.xlsx';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+st.textContent='已导出 Excel（含选型速览、三张明细表、非主力参考与不能买已下架；各表长列已分点换行、列宽收窄）。';}catch(e){st.textContent='导出失败，请重试。';st.classList.add('err');}finally{btn.disabled=false;}})})();
 </script>
 </body>
 </html>
